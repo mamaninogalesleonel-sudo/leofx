@@ -1,7 +1,7 @@
 /* LeoFX — cotizaciones_auto.js
    ARCHIVO GENERADO AUTOMÁTICAMENTE por guardar_cotizaciones.ps1 (no lo edite).
    Cotizaciones guardadas cada día por la tarea de Windows (fuente: DolarApi Bolivia). */
-const COTIZACIONES_AUTOMATICAS_FECHA = "2026-12-17T14:12";
+const COTIZACIONES_AUTOMATICAS_FECHA = "2026-12-18T02:14";
 const COTIZACIONES_AUTOMATICAS = [
   {
     "fecha": "2026-10-22",
@@ -342,7 +342,7 @@ const COTIZACIONES_AUTOMATICAS = [
   {
     "fecha": "2026-12-17",
     "oficial": 11.81,
-    "compra": 11.89,
-    "venta": 11.86
+    "compra": 11.88,
+    "venta": 11.85
   }
 ];
