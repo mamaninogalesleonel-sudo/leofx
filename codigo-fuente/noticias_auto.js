@@ -1,61 +1,85 @@
 /* LeoFX — noticias_auto.js
    ARCHIVO GENERADO AUTOMÁTICAMENTE por buscar_noticias.ps1 (no lo edite).
    Noticias de Google News relacionadas con el dólar en Bolivia. */
-const NOTICIAS_AUTOMATICAS_FECHA = "2026-12-19T01:55";
+const NOTICIAS_AUTOMATICAS_FECHA = "2026-12-19T13:27";
 const NOTICIAS_AUTOMATICAS = [
   {
-    "fecha": "2026-12-18",
-    "titular": "Dólar en Brasil cede y Bolivia mira la unificación cambiaria",
-    "fuente": "Identidad Correntina",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEE0Y29JV2NGVkwxajVoV05yN3JsZjBabkkwVmVKMEpUMTFPc0dibllwTFN0TnpGYUowSFkyQTdLdElwSnlRd2t1M3BsZjZvb1dxYXZmOUFRQzZNNTRadmpodWp1bW1RVTBqUGVXRmltZDVSUldfRHJ0NUJRTGo5UHZzUlZEUjliYmVGZkM0a0FwbFFJX2N6VGwzTWp5b3dycEdMZlBBTjVKODl6Yi1JSUpNaEVjdw?oc=5"
+    "fecha": "2026-12-19",
+    "titular": "¿Vas a cambiar dólares esta tarde? Revisa primero la cotización del mercado paralelo",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFM1ZXRqMGtUSV9aTlZMZFl5UU5DTHdPTDBLelE5REg4ZnJOZHc2ZzFfVF9OMVR3V1M2UWNxdkg5X0dnLVI1WXVQR3pfb29ORFhrTXJQZGlmMEh5TU5TQ2Q0ZEluQ29xalBKQVFCRFF1anNrUjgzN0FVUGFLWExwMV85OHdZS2lHOVJiM3RNVzNUZTlyY2lZNWxqekRhdjlSbmo3Q1o4eGNGTkFfLWtoYzI0TmxudXd6Q1QxZExadngyQUI0VU1IalBILWs?oc=5"
   },
   {
-    "fecha": "2026-12-18",
-    "titular": "Bolivia logra que el FMI apruebe el segundo desembolso por $us 214 millones",
-    "fuente": "Urgentebo",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxzMTF6dmtRM1RWZVJYTlFXZ3VTdGI1OVVpVWFOeWQzSllFVllyektHMGhEUURfeEJrODBXVnVsdWVwYS0xaGVmb0FUMEhjcVNQSVhRdWRWaDNpdk9wUDVsYjB5X0t1aXF0eVVjM2NLVy1nMXZnejluUjdveWYxWEc2TXVwVFNldnR2MXpBMHp1Yk4zaUl3OUlYVXFHQUs3Sk1aQU9mOW0?oc=5"
+    "fecha": "2026-12-19",
+    "titular": "El dólar se cotiza a Bs 11,74 este sábado y continúa con su tendencia a bajar",
+    "fuente": "unitel.bo",
+    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUl8tZWJyWmxiZEFUR1ZXVUowdGpXdW0xMFFaU21FWUM3ZFFoem82Tk9HcmhfVU5fVXpRdXFDeHUta2lTa1JhWGQxSnVKVllZQTdpNk5WaGo0c0w1d05CU3JRLWpmNEVoaFBQeFJJMVN1VHRrbWZ6Y1o4TGVmLTcyVlpkSldtNTlWYzFJMGoxNmJIaS1DZndOeHhkbWFhbklXQ1ZVV09aOWhGX3l1Qm9WeXBReElYWm0yMXM1Uk9FdGk?oc=5"
   },
   {
-    "fecha": "2026-12-18",
-    "titular": "Rodrigo Paz destaca desembolso de $us 214 millones del FMI",
-    "fuente": "El Potosí",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNNRndOckM3Y3NrZlAxQ3NIUERlU1k0QXdJdVh1bmRyTWRDN0JNbnhwRm9kRUJNQUttZ2pEeE8xQzhfSnExZk9jajNkWlhWY0NROTgycllMV3dvdmRnWlIyWEMyT1FCeVBGZnFnWWtiLXhIT0J2VHVndDg3LXZCRjN3VWt5RzNEQ0NybGt0THhkODQxRzY0U3djNnlvbmVXaG9F?oc=5"
+    "fecha": "2026-12-19",
+    "titular": "BCB prevé cerrar 2026 con reservas en divisas de hasta $us 1.500 millones.",
+    "fuente": "Asuntos Centrales",
+    "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGY0YzVaQ2NTNVBtejFvVGs0MlhQWGhyRkM4aUdHTDJpTVNOSUlxZkRkQjJHenRNZzN1OThVV1I0dGk4UWh5LUw2Z0NQd2ozRzJzVmdpN0lHck8wZTQ5bFBQdmdWM1VmeFRvckpuT3NyTTB2RzBIS2JsT0h6cTB1TDliT3BsVExGbkg4ZFBtblB1UWRKakdVOGo1eEFnRzg2TFhvNQ?oc=5"
   },
   {
-    "fecha": "2026-12-18",
-    "titular": "FMI aprueba desembolso inmediato de $us 214 millones y proyecta inflación del 11% para 2026",
-    "fuente": "EL DÍA - Noticias de Bolivia para el mundo",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTktNTUxakJST0NLcEQxX3E5Y0huV3AwREctQnpkcHRrbk9aT3FuZmdNZ24yeHJ3Rjc0dERKSnluckE0cVFwWC1DamJDTGlMSjJRNjZaMTVuTm5zcnNpaFBCenotRHdVbWJyOXJIUlRPckdVV0VJZGJyam1NSm9UVkQ4Mlk3RzdISThiT0IwQmZ1MUpzc3o3MnFWZUQzbzdGeGNmNmJCbkhpbElfajI4bzZjMTNETXFLM1FQaDZLSDhSM25kWEJrelI5aWUxSmc5?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "El FMI anuncia nuevo desembolso para Bolivia: ¿cuánto dinero suma hasta ahora?",
-    "fuente": "Bolivia.com",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjUyYjFBaWtoV1BmMWlOVjVjOFItSXMwbVNaVWlpcXR1cS1oSU53b1hNODdCdEJLVmtVUHpBVDd4MkxhbFJfQTdYcXJ3RXRXejNkUjJDSGZQUWhGSHp4eUttZTJvQWZCX2FlVEQtNlNSWGhVUTRZNXlXR3dsWFMzSF9UZlZ4MTNQV01aMFdNMkx6TmdNQmJWeW9EZl9raXlRWTRNWnBicmFaOFczMExWcV9wb3h2VENQcVBfelU4LVcycWlxVHBfMUsybXkzeUxL?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "El senado sanciona millonario crédito y el FMI autoriza desembolso inmediato para el país",
+    "fecha": "2026-12-19",
+    "titular": "El FMI anuncia otro desembolso de $211 millones y Suecia cierra su embajada en Bolivia",
     "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVJyWVRsUFJrZmF5Vmh1eGdkN0poYlZIMTV0a2R1eHFtV240WWx6RE14TkFQcWxickx3Vko0MTRSYXRBZWowNkhtZjI5cERkVGlnYy1nMEpVak5kVVI5Z1RRMVNJbEFPSjh5UXpRUHh0ajJsX2c4bjN3RTM3LUxDX2E2VlB4bncxYXlKdExYeW5SeW9xWm53ZlBiM1FDQU1kNUkwemcyaDQ0d2p1U3BpVG81cw?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEp2eHJtV2VwekFrRFhId3Q2cWtrUmp1WVFSMGVZMGtVZFFSZ3Fud3ZkbDZ5LU9PNlZCV0czWmZWcjB3M0tTNXdMOS1vX0J1cExLa3BBUnh3cU93UjJmMmJMNkVYT0FON1BFbmdaQjBib2NtNm1DS200V3lHQUlyTDQxTllpclphX19XM3g0ek9kQVNvVkdmTmIxTlFTLTRNa2JKd2NGbzc5ZWo3OGc?oc=5"
   },
   {
     "fecha": "2026-12-18",
-    "titular": "BCB confirma que Bolivia recibirá la próxima semana otro desembolso del FMI",
-    "fuente": "La Razón Digital Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEpUcXJMcnhjRlZGWVV4ZlExMXpVa19XSElielFBUXVCM1NIOUk4YWtRQkZVdHR4Wjl4LUxmUGtibURYXzNDeUNLWlRkYzFEMW5uMW4wUjJhQldUUi0yeU52SFdQYjJGWTdWbFNZVjY1Z1FmOFBVcFhwVVdHSHVQOGY5X1FHaU51dGtTRGlkaVlnOTNCLVJfak5sazdpZ2F2X2o2RDZHSTVYZ0Q5di1JVDBKRmowU3FyeFdCa0hDRXVXME0?oc=5"
+    "titular": "Banco Central ratifica tipo de cambio flexible para 2027 y descarta default externo",
+    "fuente": "eju.tv",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNldkbWEwR0wtMy1xTFp1cnVfd05ybzRjVXVKYi04bl9tT0g0anBKQVE5Z1ZPWXVVUjlYRGNaT3RtR3YtTGVVWEs1S3BRLVdYSFZyMUstWWVXeHZab2NwZGM4S2Z5amh4aG5LTXE0dlpiYWdMNUJOQTJfX1gzM0xla2tJZlBLQjVWQWJ6ejhEYlg0eVdURUR5RmtEYjdPcm9nT05WOVJLX1FtS3M?oc=5"
   },
   {
     "fecha": "2026-12-18",
-    "titular": "El país recibirá del FMI 214 millones de dólares",
+    "titular": "FMI /Aprueba nuevo desembolso de 214 millones de dólares para Bolivia",
+    "fuente": "laprensa.com.uy",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDlWNHVfcUxvREE3MnB5aVRnUnNaSTN4RUN4dndRMDBDajdBM2RQQzlTNzB2UTN4TEFxMG1DMzZrVVdTb3R6SHRhU1lLSEVwMUpaTWZVLXZWTWF0MERGTzVHZGFRc1hqdGJONTFxdFV1NU5uLVJSMWFCUzhHd0tGa0pqcU5SSnBlTDM4T0t0bW5QaFpVSVZJcGdKNEhQeXpaMThyemYxUnJNMlF1Tl9CclEzNDVLZw?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "El FMI aprueba segundo desembolso para Bolivia",
+    "fuente": "Correo del Sur",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJwd0l6NlBCd1prMWxtcnpOMHBNcUQxZ0YxcURlaDh2ZVhMTldrVEZubXNZRGpTWFBER2xXN3pNbjhrQi1WaGhsd3RUYWhWdzB1VklUUDhJUUtOTEgtUnZJUlY5RndyWnJNWXFGUThoTjNteHVKbUZEU1NMZG9NSC0yc3lrLUxCRjFBN3QycDItVGNhb1lvTkVR?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
+    "fuente": "El Deber",
+    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2xDSWV3a1N3WktBcjNJSmtKcWZvMTJJb09BbXo4eWNfcnV3UGluNDZ1Q0R4R2U5VHZzRmRXUnU1NGpiemJIOTdFQTV2Zl9Gb2h3VjBwWTNGdlVLUUxhZTQzVTd2TTRuUEhsYmFXekVDRl9hQVdmUnkzRDRyLUxLVkdhTVpDb3c4MGRqX1kxcVpmTVVtaFV5R2sxRWRPcWxRM3d4RDljN3YwbTVLU1hVVFB3?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares",
+    "fuente": "Jornada",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1ha3R3WnJ1cWtwTEJpaDFPSWVteUpmZEZDdTNWT0JFSXNhTG15SGhrbUlVbjdxck11eFdhTGl6OW1Rd0VnT2RMZWpYRnB1Yy1SV3J0bHctcmd2YXFQRWxibDloZWEyZk9pQkFnZHNEYmpES29KcmFXS3dWSUUzQUNjbjN6dlJlcVNNVm9lOWNvQUVNUWE3Yjd3?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Gobierno destaca apoyo del FMI en fortalecimiento de reservas",
     "fuente": "El Diario - Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzVsZHNZZkNSdmMzdVlLRFVJV1dfUGp2ekZ6aGhhbEd6TGE2U1pVZ0ZIblhhRlp5dk9lczV2bWRhS1dET29LUGJlelhZa0lZbThOaXRJdlhULVlrUWw2Wm1fNHM3X1pKX2EwWVhXcGtXT0V1aWhpX2F2TmtmcWVOcjZHYmM0RzhROGZBeUFCZ1VpNEx2SjhN?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOajMtRHFlYnA5OHh0UVpSNVUxR2FBaXQ5eHVvVnlVOEdjaEFHejczSi1iTjRfd2sxWVZfU21mVHhvWXJEYkxWRFNtTkRSVWVtd21DSk1hMTNfcDRDcl9QeDdSOHFwdUhNZmxLNlMybXR5QUJ6YnJXS1VoeXNQTHBneTZJZVZrR1RWTUliQ0JLeklEcXUzNW9OVmJIb3k2RFVUNEVUR2ItQmw?oc=5"
   },
   {
     "fecha": "2026-12-18",
-    "titular": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones",
-    "fuente": "DW.com",
-    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5"
+    "titular": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
+    "fuente": "Opinión Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUFJPZ3QzVk81SGJEcUw1ckl5Q1NxWm1hQUp3LVk3cldhdDVNN3RiRjBaV1JQZlN3SlJTU2ZNbjhlclYwV0JrZzF0MFUwRUZBZ2tVNkNva2lRV09wM3daNkl1cU4xZ0NBMTlaci1EVXowaENyY3k4U2xKTjZfd29TVWhOcGxGUk9XSEhzMkEtMHFWS19JQzB6ZWQzX01Mczd3SkZ5SVpTYXR3RFZZNlBCbjMtZ0NKaHZ0QmR0RlE4YlQxNmE0eWZyRkZjanJQbG1kZDlNb1lCTGpmb29CTjhr0gHkAUFVX3lxTE8yWFlud0FnZkVqQ3NhSlpncnYycC1aa0lxMW5yZ2R2WnRCRy00d0FreG9GUldzcUwtZXJuLTJLVC1wSkIwTHVXa09KSWhCWmdHM2JRcGdGb0VIYnlfVUktVTc5Mlo4clVWc2VBT2QwUzZHXzIyU2dqclIwaGtqaFFrRU5HcFA0aDhmUjRzMHV4WG40NklkU3BBWlB1VGExZHVUMnlzVnJZa2daaGhXamw5RlFrbFRra3JpM3Z2c3YxekVmeWhuUG41V0d3eEJhSWdpd1VudGMydWtyZnN4LVpKQ3RPOQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Bolivia obtiene el aval del FMI para otros US$214 millones, con dos años de contracción previstos",
+    "fuente": "www.razonysaber.com",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRPTmE4cTlNREd6Q24xNllGWk15SS1yWE1IbGlwdlZsWHhKYkVNaVFTTFBfalhRczN3Uk9oVE5yTXE0ekdOUENRN0lyXzBPZHBGY3NjN200dFc4RUtSRkxGZWtXNk1ZYzltbVdqSlNQcFBfV0lhX1lMclhSUlpldk5EOWN3VXprczRuZ2xTUUtWUE8zRHFxQWZVcUJELXZCUlNtVWRB?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Con el segundo desembolso del FMI, Bolivia sumará $us 428 millones de los $us 1.900 millones del crédito",
+    "fuente": "eju.tv",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTJqUzJhZThjRURBN0NYa0c5MkRDMEpuZGo3WXhuamxLRDE0eGNpSEpHMlRrRTlVS2lhQWNOdE5uZVVCa3daWDlrelRUNzgtUU9EMldoN2czYkxZOXNzclJBRHliLUJkUnBSMzJmbk96SkpZTjVHVFQyMTFxeDlYWGlQRThOaHZvWWRkOXZQVW50LVFaRHEtcWZhLVN2cE93RGdZQmZnaUpQYnpaZVJGX2VtUzRMcFUybnE3TDZXOFdBM28?oc=5"
   },
   {
     "fecha": "2026-12-18",
@@ -71,129 +95,63 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-18",
-    "titular": "Con el segundo desembolso del FMI, Bolivia sumará $us 428 millones de los $us 1.900 millones del crédito",
-    "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTJqUzJhZThjRURBN0NYa0c5MkRDMEpuZGo3WXhuamxLRDE0eGNpSEpHMlRrRTlVS2lhQWNOdE5uZVVCa3daWDlrelRUNzgtUU9EMldoN2czYkxZOXNzclJBRHliLUJkUnBSMzJmbk96SkpZTjVHVFQyMTFxeDlYWGlQRThOaHZvWWRkOXZQVW50LVFaRHEtcWZhLVN2cE93RGdZQmZnaUpQYnpaZVJGX2VtUzRMcFUybnE3TDZXOFdBM28?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "Bolivia obtiene el aval del FMI para otros US$214 millones, con dos años de contracción previstos",
-    "fuente": "www.razonysaber.com",
-    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTXRPTmE4cTlNREd6Q24xNllGWk15SS1yWE1IbGlwdlZsWHhKYkVNaVFTTFBfalhRczN3Uk9oVE5yTXE0ekdOUENRN0lyXzBPZHBGY3NjN200dFc4RUtSRkxGZWtXNk1ZYzltbVdqSlNQcFBfV0lhX1lMclhSUlpldk5EOWN3VXprczRuZ2xTUUtWUE8zRHFxQWZVcUJELXZCUlNtVWRB?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "Senado aprueba crédito del BID por $us 500 millones que apunta a reforzar las reservas internacionales",
-    "fuente": "Opinión Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUFJPZ3QzVk81SGJEcUw1ckl5Q1NxWm1hQUp3LVk3cldhdDVNN3RiRjBaV1JQZlN3SlJTU2ZNbjhlclYwV0JrZzF0MFUwRUZBZ2tVNkNva2lRV09wM3daNkl1cU4xZ0NBMTlaci1EVXowaENyY3k4U2xKTjZfd29TVWhOcGxGUk9XSEhzMkEtMHFWS19JQzB6ZWQzX01Mczd3SkZ5SVpTYXR3RFZZNlBCbjMtZ0NKaHZ0QmR0RlE4YlQxNmE0eWZyRkZjanJQbG1kZDlNb1lCTGpmb29CTjhr0gHkAUFVX3lxTE8yWFlud0FnZkVqQ3NhSlpncnYycC1aa0lxMW5yZ2R2WnRCRy00d0FreG9GUldzcUwtZXJuLTJLVC1wSkIwTHVXa09KSWhCWmdHM2JRcGdGb0VIYnlfVUktVTc5Mlo4clVWc2VBT2QwUzZHXzIyU2dqclIwaGtqaFFrRU5HcFA0aDhmUjRzMHV4WG40NklkU3BBWlB1VGExZHVUMnlzVnJZa2daaGhXamw5RlFrbFRra3JpM3Z2c3YxekVmeWhuUG41V0d3eEJhSWdpd1VudGMydWtyZnN4LVpKQ3RPOQ?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "Gobierno destaca apoyo del FMI en fortalecimiento de reservas",
+    "titular": "El país recibirá del FMI 214 millones de dólares",
     "fuente": "El Diario - Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOajMtRHFlYnA5OHh0UVpSNVUxR2FBaXQ5eHVvVnlVOEdjaEFHejczSi1iTjRfd2sxWVZfU21mVHhvWXJEYkxWRFNtTkRSVWVtd21DSk1hMTNfcDRDcl9QeDdSOHFwdUhNZmxLNlMybXR5QUJ6YnJXS1VoeXNQTHBneTZJZVZrR1RWTUliQ0JLeklEcXUzNW9OVmJIb3k2RFVUNEVUR2ItQmw?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzVsZHNZZkNSdmMzdVlLRFVJV1dfUGp2ekZ6aGhhbEd6TGE2U1pVZ0ZIblhhRlp5dk9lczV2bWRhS1dET29LUGJlelhZa0lZbThOaXRJdlhULVlrUWw2Wm1fNHM3X1pKX2EwWVhXcGtXT0V1aWhpX2F2TmtmcWVOcjZHYmM0RzhROGZBeUFCZ1VpNEx2SjhN?oc=5"
   },
   {
     "fecha": "2026-12-18",
-    "titular": "Bolivia recibe un nuevo desembolso del FMI por 214 millones de dólares",
-    "fuente": "Jornada",
-    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk1ha3R3WnJ1cWtwTEJpaDFPSWVteUpmZEZDdTNWT0JFSXNhTG15SGhrbUlVbjdxck11eFdhTGl6OW1Rd0VnT2RMZWpYRnB1Yy1SV3J0bHctcmd2YXFQRWxibDloZWEyZk9pQkFnZHNEYmpES29KcmFXS3dWSUUzQUNjbjN6dlJlcVNNVm9lOWNvQUVNUWE3Yjd3?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
-    "fuente": "El Deber",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2xDSWV3a1N3WktBcjNJSmtKcWZvMTJJb09BbXo4eWNfcnV3UGluNDZ1Q0R4R2U5VHZzRmRXUnU1NGpiemJIOTdFQTV2Zl9Gb2h3VjBwWTNGdlVLUUxhZTQzVTd2TTRuUEhsYmFXekVDRl9hQVdmUnkzRDRyLUxLVkdhTVpDb3c4MGRqX1kxcVpmTVVtaFV5R2sxRWRPcWxRM3d4RDljN3YwbTVLU1hVVFB3?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "El FMI aprueba segundo desembolso para Bolivia",
-    "fuente": "Correo del Sur",
-    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFJwd0l6NlBCd1prMWxtcnpOMHBNcUQxZ0YxcURlaDh2ZVhMTldrVEZubXNZRGpTWFBER2xXN3pNbjhrQi1WaGhsd3RUYWhWdzB1VklUUDhJUUtOTEgtUnZJUlY5RndyWnJNWXFGUThoTjNteHVKbUZEU1NMZG9NSC0yc3lrLUxCRjFBN3QycDItVGNhb1lvTkVR?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "FMI /Aprueba nuevo desembolso de 214 millones de dólares para Bolivia",
-    "fuente": "laprensa.com.uy",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZDlWNHVfcUxvREE3MnB5aVRnUnNaSTN4RUN4dndRMDBDajdBM2RQQzlTNzB2UTN4TEFxMG1DMzZrVVdTb3R6SHRhU1lLSEVwMUpaTWZVLXZWTWF0MERGTzVHZGFRc1hqdGJONTFxdFV1NU5uLVJSMWFCUzhHd0tGa0pqcU5SSnBlTDM4T0t0bW5QaFpVSVZJcGdKNEhQeXpaMThyemYxUnJNMlF1Tl9CclEzNDVLZw?oc=5"
-  },
-  {
-    "fecha": "2026-12-18",
-    "titular": "Banco Central ratifica tipo de cambio flexible para 2027 y descarta default externo",
-    "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNldkbWEwR0wtMy1xTFp1cnVfd05ybzRjVXVKYi04bl9tT0g0anBKQVE5Z1ZPWXVVUjlYRGNaT3RtR3YtTGVVWEs1S3BRLVdYSFZyMUstWWVXeHZab2NwZGM4S2Z5amh4aG5LTXE0dlpiYWdMNUJOQTJfX1gzM0xla2tJZlBLQjVWQWJ6ejhEYlg0eVdURUR5RmtEYjdPcm9nT05WOVJLX1FtS3M?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI autoriza segundo desembolso inmediato a Bolivia de $us 214 millones",
-    "fuente": "El Deber",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWNZTlc4Nk5RU2ZmVW1lNWdZVl93UmRMZVRHemhZVmpLdnBMUUtSdllqQS15MFpraDRnd3lWQlVxWWsxaU9YWklOdm5ST2V0aDlqZlUzaTJQZHMtckFGUUF1bVduNmR0ZS1CMFNMWkFST2gwVThKdWxBenNWOUNpaWJZeE43bUJZY3V6aVRsZVVHZXNIdmplYTVOWmYwVm4tajdQRGxSRGRjR2lG?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia",
-    "fuente": "Oxígeno Digital",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmRSMDZHbktUZThrOVVuYzB5YkxtYVh6RWREME1ENVlpOFNMYnNPdl9YYlFQNUc3UllmRDRRMmlLTkZyckV6NnRoZk9BdGRxR3ZHS01nRFkyTGhDMzdnS0dLdlV3VF85dlk3Um5haXhJUk9KZXNoZWJrejljM0w3VDRfVHJjWGY2NGE5SEVGZnU0U3JtZUhnWE5GWldEc3JvdVJJ?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI habilita nuevo desembolso de $us 214 millones para Bolivia tras revisión del acuerdo económico",
-    "fuente": "La Voz de Tarija",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzBMcXV3T1Ywb1pDZ196MTIyUldISzA0WHB2dVdsZFV0ZW9kN0pIZVBJMEllWUR1ZWVpXzVmUzRaY1pKaHVBcXllcjBuSXpnUmN5LUN6N3NZd1N4bDRWanRqZzdPdllFWkRPLWFYVU5rdFpyMlBBWGthOUFoYTBIdnFpSEwyaVhmb2EyZklKa1QzVGZNV1lRc2Vtd29wLTBjR2dwM0lSX3p3RElWMV9FVFZZZzFsU2J5cVZQcmFlbFhmUWVWYTdGZkRHVXVIZ3ZM?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia tras primera revisión del acuerdo",
-    "fuente": "Visión 360",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMDlGY0dzZDBVUHBvakpNdGpBTUtmcVI1TnN6WHdQY0dtREFZRmRGRGcwTGN2Ym5FQVVjdlRIaGwydlZNdUVFT3FuaTdad2syOGpjUkpHdUlZaUVGZk83MTh4eDVIUE1IZFZ2SGNtYm1FRG9GN3RKRk82c0laTDNLZFlpSVpxdnB1eWpvR25UYnQtWEdDam5EQ1NxWFlrcXFpZGtRMjJFNXpEejd0WDdxbEJhZmJhM1lORFBKSGlCQnliSXd4LU4xbEZkQy1sVjJJVTFSUjhPWGpGV0tERVHSAeMBQVVfeXFMUE1WT1oyWmtrOTBIUTQzdl9NVW5CNXFLYXl6dUIzQ245dG5YSXk0UlRFSmVPdmtKR1JhcnZOX1pJUG5wXzc2el8wT3A2TnN0Zkt3QnNKbXhOdDQwbEVNWGh2TzhQbFZLajVPWDBkQ1hLRmtnUTBaMTBqcy1rY3BGQ2VLR2lGUzhSdllpS0owM3N5bVdRLU9TczFjdkxkNlIwdmMxTl9YZUVNVFZKTXl2clQ1MWdTZ1ptdzJKaEJKbWJvMnQtRE82NS1GOXFsU1NNdTF6Z1Rtc2duZzNKbXZLRWRZWms?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI aprueba segundo desembolso de $us 214 millones para Bolivia",
-    "fuente": "Correo del Sur",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb212YjRXSDBOaFk1NnlDZGw2RzdKLVIzZkhyVFBabjVNR0E0YXRfUnY0eUticE91QU94a3NLbENQVkdxeUppMUNSOUFKVmpzRENaUnozSVlHLVFuTW5rWktrbndPTTg1YkkzVFRuY1c2eXNnM3Z4MDlRN3BfQjI1UFUwVEJ2RS1MTUphUHdHLVVWSTN6SHZyTWNpYm02MlMwR1BJaFNjYTJBS0xKQklj?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI autoriza segundo desembolso para Bolivia de $us 214 millones",
-    "fuente": "La Patria Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZfaktrNzNzUDZuVVVBMHRwVVA4SlJCRS1fYlZEYzIydXNMY1RiUWpxNVBDcS1BQTNPeGRUOEU2c1NNX0d6S2U4MnlIS0V5UVVCN0N6a1Q3VldBaHhDWk1pbWw1WTRsSDNocGR1Yld4blNSc3VYT3JwaG9IV2l6d1hQcDBFc2E1ejZ5RXhKLUduZVMtV09xNGp6bw?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "El Directorio del FMI libera el segundo desembolso para Bolivia",
-    "fuente": "elpost.com.bo",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeThrSElQaGYzYm1tRW16M1dyQ1hORC11R0VtOXBsY0tIb3B1MTZ3cTczNnQwZTRDRjVRYVgwaWNNaV92S3lNUjlDaUZOMEZKdmpBWkxZcDlPczFRZVRwYkdOVmhZRTk5c0hoMHZuNFNIbmU1WlY3dHBtZmF1Q1dJc3ROQ3ZLQjh3V0lHRjIxUjljZ1NYbGIwSFpoTldkdw?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
-    "fuente": "Los Tiempos",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3lfUlBKdmtON2NHS3puT1FDS2w2b2dINFlEVlMxWGJxa2ZCS2lWdjhjSzRsSldWVm91Zk5oSWcwVjllNy1wb0F5YTd6ODBubkt5M216RmtQdkdIOXpDcXdMV1pYZ1NrVExzcHpoWGJUbFdnRmhTWHRVM1BwUE5JZlYxQ1BsYURyRjg4eHFYQWhTdHVnRm9CR0JON0VHSlpXcXF0bDlTVWgwUjFlYVVlYktHbFVmZw?oc=5"
-  },
-  {
-    "fecha": "2026-12-17",
-    "titular": "FMI aprueba segundo desembolso para Bolivia por $us 214 millones",
+    "titular": "BCB confirma que Bolivia recibirá la próxima semana otro desembolso del FMI",
     "fuente": "La Razón Digital Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjNyczliRVNBVDA2ZXpyajZ5ODVVNmZ2dUJOSGRGVmVwLTRqdlVtSTNwR3FtQ3ZSRXkxMDVXX0lEeWN1YW9DWU90dms2THBpNkxOV3lDSTdBejZuZms0cUNkVWRyM0NGTkFVZ1c1MHlMWmg0bklXYlJBNnRTWDkxQkFUZUY0WWpjRmZYcnlNRFFlR0NQek5GaVZmLWZXNGp6Vmo4QTY3RzVZT2Mwam5NajdZVQ?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEpUcXJMcnhjRlZGWVV4ZlExMXpVa19XSElielFBUXVCM1NIOUk4YWtRQkZVdHR4Wjl4LUxmUGtibURYXzNDeUNLWlRkYzFEMW5uMW4wUjJhQldUUi0yeU52SFdQYjJGWTdWbFNZVjY1Z1FmOFBVcFhwVVdHSHVQOGY5X1FHaU51dGtTRGlkaVlnOTNCLVJfak5sazdpZ2F2X2o2RDZHSTVYZ0Q5di1JVDBKRmowU3FyeFdCa0hDRXVXME0?oc=5"
   },
   {
-    "fecha": "2026-12-17",
-    "titular": "El dólar bipolar y el nuevo tótem de la economía boliviana",
-    "fuente": "FmBolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZWhERWlZanZHcklta1djVTB6ZjhTYmRiRFBiYXl6SXk4UnJtOWx0djRTR21XNkFPeEYweXhlUTRIWmFkLVZuWkVITDNVb2wwczFhN3JXTHlDVGZmYzVzNTRpelZ5VXdFbDRJMFZsS09uMFFxWGMzZTZDalRsMTlkSEQzOVRkdVpnMWJ6WHF0SmRiV1JZZ1hyRi04eEhBQQ?oc=5"
+    "fecha": "2026-12-18",
+    "titular": "El senado sanciona millonario crédito y el FMI autoriza desembolso inmediato para el país",
+    "fuente": "eju.tv",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVJyWVRsUFJrZmF5Vmh1eGdkN0poYlZIMTV0a2R1eHFtV240WWx6RE14TkFQcWxickx3Vko0MTRSYXRBZWowNkhtZjI5cERkVGlnYy1nMEpVak5kVVI5Z1RRMVNJbEFPSjh5UXpRUHh0ajJsX2c4bjN3RTM3LUxDX2E2VlB4bncxYXlKdExYeW5SeW9xWm53ZlBiM1FDQU1kNUkwemcyaDQ0d2p1U3BpVG81cw?oc=5"
   },
   {
-    "fecha": "2026-12-17",
-    "titular": "FMI aprueba un nuevo “desembolso inmediato” para Bolivia por $us 214 millones",
-    "fuente": "unitel.bo",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdTBUUzdQU0FUeFhhTi12dWVCWlNXVHdRTVE2QUhFQVlfc0hPcW9vTGtYem1DY0FUSnp6WUtmWmNKRUtndWxsalNtRTdqeHcwX05NZk96TTFlSkE1S19jTjloR3YwaGdLSUxaTkxmYWdaOVRiVXNuc1F2Z0VFWnRZY2s0RmJjMG9IeF9ZeTRoOWhRaFVRUUNTRkZHU1Y0ZWM2b2lSUHFBcnFSOEJwNFVXd3pVa2VfWmFRREhVa3d3?oc=5"
+    "fecha": "2026-12-18",
+    "titular": "El FMI anuncia nuevo desembolso para Bolivia: ¿cuánto dinero suma hasta ahora?",
+    "fuente": "Bolivia.com",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjUyYjFBaWtoV1BmMWlOVjVjOFItSXMwbVNaVWlpcXR1cS1oSU53b1hNODdCdEJLVmtVUHpBVDd4MkxhbFJfQTdYcXJ3RXRXejNkUjJDSGZQUWhGSHp4eUttZTJvQWZCX2FlVEQtNlNSWGhVUTRZNXlXR3dsWFMzSF9UZlZ4MTNQV01aMFdNMkx6TmdNQmJWeW9EZl9raXlRWTRNWnBicmFaOFczMExWcV9wb3h2VENQcVBfelU4LVcycWlxVHBfMUsybXkzeUxL?oc=5"
   },
   {
-    "fecha": "2026-12-17",
-    "titular": "Paz resalta nuevo desembolso del FMI y la sanción de la Ley de Inversiones, dice es para “mejorar la vida de los bolivianos”",
-    "fuente": "Oxígeno Digital",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnlyZkdxdXphaDd1ZnpENXR3dkQ1cEJyVEFBckRIeGFVLXpvWlN5UE56bHlQTi1GQVFsYUQ5TUZTMjIwRnVUc0EzM0JkcG9Ja3I3Z3Nna181eWpWSGFvV0M3S2QteVBHVHh6MjBOOTdBc2NBc25DbVFKdXNta1RpVm82dGxYS0k2cDlRVllXSXk0QmpsZXdrSFFXcmIwQ040c3hsZnVFd1RTZ2FqeEZ2STRORFMtYkZwRTBvWnM1aGhuQ0xzQnpZcTNzWThnR0x4UG5FTWZsejQ?oc=5"
+    "fecha": "2026-12-18",
+    "titular": "FMI aprueba desembolso inmediato de $us 214 millones y proyecta inflación del 11% para 2026",
+    "fuente": "EL DÍA - Noticias de Bolivia para el mundo",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLTktNTUxakJST0NLcEQxX3E5Y0huV3AwREctQnpkcHRrbk9aT3FuZmdNZ24yeHJ3Rjc0dERKSnluckE0cVFwWC1DamJDTGlMSjJRNjZaMTVuTm5zcnNpaFBCenotRHdVbWJyOXJIUlRPckdVV0VJZGJyam1NSm9UVkQ4Mlk3RzdISThiT0IwQmZ1MUpzc3o3MnFWZUQzbzdGeGNmNmJCbkhpbElfajI4bzZjMTNETXFLM1FQaDZLSDhSM25kWEJrelI5aWUxSmc5?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Rodrigo Paz destaca desembolso de $us 214 millones del FMI",
+    "fuente": "El Potosí",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNNRndOckM3Y3NrZlAxQ3NIUERlU1k0QXdJdVh1bmRyTWRDN0JNbnhwRm9kRUJNQUttZ2pEeE8xQzhfSnExZk9jajNkWlhWY0NROTgycllMV3dvdmRnWlIyWEMyT1FCeVBGZnFnWWtiLXhIT0J2VHVndDg3LXZCRjN3VWt5RzNEQ0NybGt0THhkODQxRzY0U3djNnlvbmVXaG9F?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Bolivia logra que el FMI apruebe el segundo desembolso por $us 214 millones",
+    "fuente": "Urgentebo",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWxzMTF6dmtRM1RWZVJYTlFXZ3VTdGI1OVVpVWFOeWQzSllFVllyektHMGhEUURfeEJrODBXVnVsdWVwYS0xaGVmb0FUMEhjcVNQSVhRdWRWaDNpdk9wUDVsYjB5X0t1aXF0eVVjM2NLVy1nMXZnejluUjdveWYxWEc2TXVwVFNldnR2MXpBMHp1Yk4zaUl3OUlYVXFHQUs3Sk1aQU9mOW0?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Dólar en Brasil cede y Bolivia mira la unificación cambiaria",
+    "fuente": "Identidad Correntina",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEE0Y29JV2NGVkwxajVoV05yN3JsZjBabkkwVmVKMEpUMTFPc0dibllwTFN0TnpGYUowSFkyQTdLdElwSnlRd2t1M3BsZjZvb1dxYXZmOUFRQzZNNTRadmpodWp1bW1RVTBqUGVXRmltZDVSUldfRHJ0NUJRTGo5UHZzUlZEUjliYmVGZkM0a0FwbFFJX2N6VGwzTWp5b3dycEdMZlBBTjVKODl6Yi1JSUpNaEVjdw?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "FMI concluye revisión de programa de crédito para Bolivia y desembolsa USD 214 millones",
+    "fuente": "DW.com",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVRzXzNuYWRBZEplajV1RHh2bUFmbUVqYVA5MWhHNXJBSWJ5a2laTkFHejl2R3M0anNOYWhHeTZEM04zTWNyeUpiOE9la2toWkI3anpjSnU5SGtTUWRGRGNOZm5QYzZyU2w5YzhiVEV2X2RGVDNJUUxWbHJDcmh3U2RfbWQwTk1RZm9DSy1TR1JhMXBRVTV3YUhKMElwSXdnRXMwdUpzcEpIWlnSAasBQVVfeXFMTzg5VkoxQkFmV3VOWDk5WFp3M3VSNVlXMU5uS0pmQ0dsNUFWU2lXaV9rb0tUYk9jOGJxSjNmTlpZTk5FUFd6clNvcUFBRF9Kb3paMVZfRDUxXzVJR2pJMTNQLXVPV19PRXI5ZEFUaFVjTTNGOGR6bjJQcWExVVVzVDJmbm9KUklZaGFaNmNnTkhXZXJLNDdidHNQdEZXb0xCTWpFMEliWVVYamdn?oc=5"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titular": "Gobierno agiliza devolución de Cedeims para fortalecer flujo de divisas en el país",
+    "fuente": "Economy Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHA1LTV2UG0wZHhRMUtHUjRPT1BHdHcycDg1a2U4bUVNQWZQek5iWkhYNzhLWlZ1ajFDQ0JBUC1aZkVHZnJreXA3aVNUTlRIMzhFanl0Z3FDX0pfVWJjdmtldVk4aVBuLWNYY2NZMzVkU2hmZkF4Qnp1ajBLY3JPVmtSdTFXY0ptanhVS3VHZ081N3hmaU9Lc1JKQzV2Zw?oc=5"
   },
   {
     "fecha": "2026-12-17",
@@ -215,9 +173,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-17",
-    "titular": "ÚLTIMO MOMENTO | FMI anuncia un millonario desembolso «inmediato» para Bolivia",
-    "fuente": "La iguana TV",
-    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S0d5bUU0bE8yUkE2bm81cHJuVlZXTmhsVVgwc0JiYmEtdmhscTl4bExYMF9LOEUtOTE5cUE0Sm40bW9Kc1FVZ3hYYWh2NFplQk5mVE1jRUdkRUY2cXpEd1BWelhqSU42SXFJQlc4eE5yS1k?oc=5"
+    "titular": "FMI aprueba desembolso “inmediato” de $us 214 millones para Bolivia luego de una primera revisión del acuerdo",
+    "fuente": "eju.tv",
+    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTlctSU1vSk5RbkNEeGc2NUFhUDIxUUFaTGJfWFFNcm5iYjg3Z0pvaTQ4OXQ2ZW9IdG1mRTZKQm9MTlJURWMyM0V6NElfM0lNSy14Y0s1dVpqZGY4azlKOTNwdnBpZ0IybXpvTm9VSGlOaTZHTWNBMnpOcEFSNGgxc0JrZTNlOFExWFpjbmdwMmFfcHl3UVlXUEwyaTZvQWR0b1ZpMURWbkpIakRCY1VraG5LblRJbmhMZW5VcVQyRzk5UkxPZ1JqZDJB?oc=5"
   },
   {
     "fecha": "2026-12-17",
@@ -233,9 +191,99 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-17",
-    "titular": "FMI aprueba desembolso “inmediato” de $us 214 millones para Bolivia luego de una primera revisión del acuerdo",
-    "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTlctSU1vSk5RbkNEeGc2NUFhUDIxUUFaTGJfWFFNcm5iYjg3Z0pvaTQ4OXQ2ZW9IdG1mRTZKQm9MTlJURWMyM0V6NElfM0lNSy14Y0s1dVpqZGY4azlKOTNwdnBpZ0IybXpvTm9VSGlOaTZHTWNBMnpOcEFSNGgxc0JrZTNlOFExWFpjbmdwMmFfcHl3UVlXUEwyaTZvQWR0b1ZpMURWbkpIakRCY1VraG5LblRJbmhMZW5VcVQyRzk5UkxPZ1JqZDJB?oc=5"
+    "titular": "FMI aprueba un nuevo “desembolso inmediato” para Bolivia por $us 214 millones",
+    "fuente": "unitel.bo",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdTBUUzdQU0FUeFhhTi12dWVCWlNXVHdRTVE2QUhFQVlfc0hPcW9vTGtYem1DY0FUSnp6WUtmWmNKRUtndWxsalNtRTdqeHcwX05NZk96TTFlSkE1S19jTjloR3YwaGdLSUxaTkxmYWdaOVRiVXNuc1F2Z0VFWnRZY2s0RmJjMG9IeF9ZeTRoOWhRaFVRUUNTRkZHU1Y0ZWM2b2lSUHFBcnFSOEJwNFVXd3pVa2VfWmFRREhVa3d3?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "ÚLTIMO MOMENTO | FMI anuncia un millonario desembolso «inmediato» para Bolivia",
+    "fuente": "La iguana TV",
+    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13S0d5bUU0bE8yUkE2bm81cHJuVlZXTmhsVVgwc0JiYmEtdmhscTl4bExYMF9LOEUtOTE5cUE0Sm40bW9Kc1FVZ3hYYWh2NFplQk5mVE1jRUdkRUY2cXpEd1BWelhqSU42SXFJQlc4eE5yS1k?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "El dólar bipolar y el nuevo tótem de la economía boliviana",
+    "fuente": "FmBolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZWhERWlZanZHcklta1djVTB6ZjhTYmRiRFBiYXl6SXk4UnJtOWx0djRTR21XNkFPeEYweXhlUTRIWmFkLVZuWkVITDNVb2wwczFhN3JXTHlDVGZmYzVzNTRpelZ5VXdFbDRJMFZsS09uMFFxWGMzZTZDalRsMTlkSEQzOVRkdVpnMWJ6WHF0SmRiV1JZZ1hyRi04eEhBQQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "Paz resalta nuevo desembolso del FMI y la sanción de la Ley de Inversiones, dice es para “mejorar la vida de los bolivianos”",
+    "fuente": "Oxígeno Digital",
+    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnlyZkdxdXphaDd1ZnpENXR3dkQ1cEJyVEFBckRIeGFVLXpvWlN5UE56bHlQTi1GQVFsYUQ5TUZTMjIwRnVUc0EzM0JkcG9Ja3I3Z3Nna181eWpWSGFvV0M3S2QteVBHVHh6MjBOOTdBc2NBc25DbVFKdXNta1RpVm82dGxYS0k2cDlRVllXSXk0QmpsZXdrSFFXcmIwQ040c3hsZnVFd1RTZ2FqeEZ2STRORFMtYkZwRTBvWnM1aGhuQ0xzQnpZcTNzWThnR0x4UG5FTWZsejQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI decide nuevo desembolso de crédito para Bolivia: $us 214 millones",
+    "fuente": "Los Tiempos",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3lfUlBKdmtON2NHS3puT1FDS2w2b2dINFlEVlMxWGJxa2ZCS2lWdjhjSzRsSldWVm91Zk5oSWcwVjllNy1wb0F5YTd6ODBubkt5M216RmtQdkdIOXpDcXdMV1pYZ1NrVExzcHpoWGJUbFdnRmhTWHRVM1BwUE5JZlYxQ1BsYURyRjg4eHFYQWhTdHVnRm9CR0JON0VHSlpXcXF0bDlTVWgwUjFlYVVlYktHbFVmZw?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "El Directorio del FMI libera el segundo desembolso para Bolivia",
+    "fuente": "elpost.com.bo",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeThrSElQaGYzYm1tRW16M1dyQ1hORC11R0VtOXBsY0tIb3B1MTZ3cTczNnQwZTRDRjVRYVgwaWNNaV92S3lNUjlDaUZOMEZKdmpBWkxZcDlPczFRZVRwYkdOVmhZRTk5c0hoMHZuNFNIbmU1WlY3dHBtZmF1Q1dJc3ROQ3ZLQjh3V0lHRjIxUjljZ1NYbGIwSFpoTldkdw?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI aprueba segundo desembolso para Bolivia por $us 214 millones",
+    "fuente": "La Razón Digital Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQjNyczliRVNBVDA2ZXpyajZ5ODVVNmZ2dUJOSGRGVmVwLTRqdlVtSTNwR3FtQ3ZSRXkxMDVXX0lEeWN1YW9DWU90dms2THBpNkxOV3lDSTdBejZuZms0cUNkVWRyM0NGTkFVZ1c1MHlMWmg0bklXYlJBNnRTWDkxQkFUZUY0WWpjRmZYcnlNRFFlR0NQek5GaVZmLWZXNGp6Vmo4QTY3RzVZT2Mwam5NajdZVQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI autoriza segundo desembolso para Bolivia de $us 214 millones",
+    "fuente": "La Patria Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3ZfaktrNzNzUDZuVVVBMHRwVVA4SlJCRS1fYlZEYzIydXNMY1RiUWpxNVBDcS1BQTNPeGRUOEU2c1NNX0d6S2U4MnlIS0V5UVVCN0N6a1Q3VldBaHhDWk1pbWw1WTRsSDNocGR1Yld4blNSc3VYT3JwaG9IV2l6d1hQcDBFc2E1ejZ5RXhKLUduZVMtV09xNGp6bw?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI aprueba segundo desembolso de $us 214 millones para Bolivia",
+    "fuente": "Correo del Sur",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb212YjRXSDBOaFk1NnlDZGw2RzdKLVIzZkhyVFBabjVNR0E0YXRfUnY0eUticE91QU94a3NLbENQVkdxeUppMUNSOUFKVmpzRENaUnozSVlHLVFuTW5rWktrbndPTTg1YkkzVFRuY1c2eXNnM3Z4MDlRN3BfQjI1UFUwVEJ2RS1MTUphUHdHLVVWSTN6SHZyTWNpYm02MlMwR1BJaFNjYTJBS0xKQklj?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI aprueba nuevo desembolso de $us 214 millones para Bolivia tras primera revisión del acuerdo",
+    "fuente": "Visión 360",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMDlGY0dzZDBVUHBvakpNdGpBTUtmcVI1TnN6WHdQY0dtREFZRmRGRGcwTGN2Ym5FQVVjdlRIaGwydlZNdUVFT3FuaTdad2syOGpjUkpHdUlZaUVGZk83MTh4eDVIUE1IZFZ2SGNtYm1FRG9GN3RKRk82c0laTDNLZFlpSVpxdnB1eWpvR25UYnQtWEdDam5EQ1NxWFlrcXFpZGtRMjJFNXpEejd0WDdxbEJhZmJhM1lORFBKSGlCQnliSXd4LU4xbEZkQy1sVjJJVTFSUjhPWGpGV0tERVHSAeMBQVVfeXFMUE1WT1oyWmtrOTBIUTQzdl9NVW5CNXFLYXl6dUIzQ245dG5YSXk0UlRFSmVPdmtKR1JhcnZOX1pJUG5wXzc2el8wT3A2TnN0Zkt3QnNKbXhOdDQwbEVNWGh2TzhQbFZLajVPWDBkQ1hLRmtnUTBaMTBqcy1rY3BGQ2VLR2lGUzhSdllpS0owM3N5bVdRLU9TczFjdkxkNlIwdmMxTl9YZUVNVFZKTXl2clQ1MWdTZ1ptdzJKaEJKbWJvMnQtRE82NS1GOXFsU1NNdTF6Z1Rtc2duZzNKbXZLRWRZWms?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI habilita nuevo desembolso de $us 214 millones para Bolivia tras revisión del acuerdo económico",
+    "fuente": "La Voz de Tarija",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTzBMcXV3T1Ywb1pDZ196MTIyUldISzA0WHB2dVdsZFV0ZW9kN0pIZVBJMEllWUR1ZWVpXzVmUzRaY1pKaHVBcXllcjBuSXpnUmN5LUN6N3NZd1N4bDRWanRqZzdPdllFWkRPLWFYVU5rdFpyMlBBWGthOUFoYTBIdnFpSEwyaVhmb2EyZklKa1QzVGZNV1lRc2Vtd29wLTBjR2dwM0lSX3p3RElWMV9FVFZZZzFsU2J5cVZQcmFlbFhmUWVWYTdGZkRHVXVIZ3ZM?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "Directorio del FMI autoriza un segundo desembolso de $us 214 millones para Bolivia",
+    "fuente": "Oxígeno Digital",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmRSMDZHbktUZThrOVVuYzB5YkxtYVh6RWREME1ENVlpOFNMYnNPdl9YYlFQNUc3UllmRDRRMmlLTkZyckV6NnRoZk9BdGRxR3ZHS01nRFkyTGhDMzdnS0dLdlV3VF85dlk3Um5haXhJUk9KZXNoZWJrejljM0w3VDRfVHJjWGY2NGE5SEVGZnU0U3JtZUhnWE5GWldEc3JvdVJJ?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "FMI autoriza segundo desembolso inmediato a Bolivia de $us 214 millones",
+    "fuente": "El Deber",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWNZTlc4Nk5RU2ZmVW1lNWdZVl93UmRMZVRHemhZVmpLdnBMUUtSdllqQS15MFpraDRnd3lWQlVxWWsxaU9YWklOdm5ST2V0aDlqZlUzaTJQZHMtckFGUUF1bVduNmR0ZS1CMFNMWkFST2gwVThKdWxBenNWOUNpaWJZeE43bUJZY3V6aVRsZVVHZXNIdmplYTVOWmYwVm4tajdQRGxSRGRjR2lG?oc=5"
+  },
+  {
+    "fecha": "2026-12-17",
+    "titular": "BOLIVIA CUMPLE LAS METAS DE SU PROGRAMA ECONÓMICO Y LOGRA UN NUEVO DESEMBOLSO DEL FMI POR $us 214 MILLONES | MEFP",
+    "fuente": "MEFP",
+    "enlace": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rb3V3VVRPQVlBbEd5THFwSndsUjhId1JmSUl1TnlBQXpCcUZ4aG93Z3FpY1lkemdiY2pWc1o3bkRYTmRFMHAzZVd1ZWpZVXNjUWJpT0hCU3p3aFU?oc=5"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titular": "Criptomonedas en Bolivia 2027: USDT, dólar oficial, leyes y dónde comprar",
+    "fuente": "Criptoinforme",
+    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OeDF2ZktpcjZQRUVyQ19GZk5zRWVucEdjSVpzVVZHUTB0RF95Yk9uT2gtdlF0b3AtS2t5Y05wV25vQWE4bm91clI5dkFma1V5NjVESWdSTjBxX0Jf?oc=5"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titular": "Banco Central libera $us 30,1 millones para devolver depósitos de hasta $us 50.000",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckpOVkVfdGplSlZwNWQzOTEtdktpU1lRcmFRamZna2JvOWhmX21wdW5RYk5FcHZTRHJUWnR2Rk9IUnFHaG1vUXYxSk1HcDNBTVdRbldoR1RMYnRoMXZSYVNja0hTY0tFMUhnV2NSSDR3V2REeF9QQTNFRkotbUVjNE5HNjd1NEpCTEg5WkpJa05zYml2NmNfRmQ5S2JZMFBOTGk2bkdzc0JWcU53UWFZM1FTZlJvX2lHdHAyZldiV0J5bWZsdHZ3a2Vn?oc=5"
   },
   {
     "fecha": "2026-12-16",
@@ -248,18 +296,6 @@ const NOTICIAS_AUTOMATICAS = [
     "titular": "BCB devuelve $us 30,1 millones a bancos para devolver depósitos de hasta $us 50.000",
     "fuente": "Correo del Sur",
     "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ1BwYVRraFRSdXVsRGstQk1fcGpldDU1VUJsR21sNTU2MGdLLWNMalpGaGpFRDVOSlpwMTNOcm5mMFNUYVUwT1RtWGZER3NJd0ZMNm5aTzNmV0YzeFdNcXVUX1doZm5vV2RhYUdOVW83dTF2d0I4T3JIc0NmNGltbm51SGRWcXB6ZEFJNmZBU2pYUFJLVW90bTJKNzdwd056TFVxckc1UEZncjBuS3FueTlZeHF4X2w3Uy0yNkR6Q0lRaVA4WDRJVg?oc=5"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titular": "Banco Central libera $us 30,1 millones para devolver depósitos de hasta $us 50.000",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckpOVkVfdGplSlZwNWQzOTEtdktpU1lRcmFRamZna2JvOWhmX21wdW5RYk5FcHZTRHJUWnR2Rk9IUnFHaG1vUXYxSk1HcDNBTVdRbldoR1RMYnRoMXZSYVNja0hTY0tFMUhnV2NSSDR3V2REeF9QQTNFRkotbUVjNE5HNjd1NEpCTEg5WkpJa05zYml2NmNfRmQ5S2JZMFBOTGk2bkdzc0JWcU53UWFZM1FTZlJvX2lHdHAyZldiV0J5bWZsdHZ3a2Vn?oc=5"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titular": "Criptomonedas en Bolivia 2027: USDT, dólar oficial, leyes y dónde comprar",
-    "fuente": "Criptoinforme",
-    "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OeDF2ZktpcjZQRUVyQ19GZk5zRWVucEdjSVpzVVZHUTB0RF95Yk9uT2gtdlF0b3AtS2t5Y05wV25vQWE4bm91clI5dkFma1V5NjVESWdSTjBxX0Jf?oc=5"
   },
   {
     "fecha": "2026-12-15",
@@ -293,75 +329,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-14",
-    "titular": "Uyuni-Hito 60: cuatro licitaciones fallidas con crédito aprobado",
-    "fuente": "elpost.com.bo",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnA0RGxiT2dnVXVldW11b0szeEJCN0xMOXBESk1oSWlRMVJSd0F0d2E3XzFfTnIzc2s4amwwSnFXb0ZyVGRCRU54WjltcXg4bGpzaXUwMkNXV2N0ZTI5MkRIMUFVQUx0cFdzQUhXNktFbUZHaGp4RXU5RHYxRFV5NnE1NmV0SzJKV29PandqU19rRGh3TWhHM1A0YTZBdw?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Doria Medina ante aumento de reservas: “Bolivia no debería pasar de vivir del gas a vivir de los créditos”",
-    "fuente": "EL DÍA - Noticias de Bolivia para el mundo",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeG0xZTNOa0dWNVpQUnk3ZE03QThQZ1NfdUcwTzgyM0U0R05LQ0M5U1RrN0lZVmVBeThsbFNvX3FfczdtODFmdHI5Zk1faFpNVXlWOTNXQVlsQ09ReXItWkI4UDhUNUttdzdwYmdYS1A5VzZQTE1RWkU4aGhVZ3oyRllBNnN4dk1TQlpxNlh0WUdOdkhqaE5JUDZwdzZkV3ZlblVydy1SVHpNNXhoX0RXVGhJdUJ3UkZKa29GZHRIekw0WEFuQ2NZUHZMQU42ZWNRSUxIdDVLcUNlM3JMQnJxSVNiOA?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "El dólar arranca al alza y Bolivia sigue bajo presión cambiaria",
-    "fuente": "Identidad Correntina",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUY0Mld2QURfMGxMaFNSOFFob1g5T2lybGZHUVRvTzlDdzNYbGktMVdLdExQdDkyRUxYWERiQk5uRnByVmEwZDVoTDUwYjdTVEdvV3AxTTY1TVQzWnBBbWFpZkxpUnlVZVhTQ242SUNJcE9nRWpoTlptSGJ0b2doLTNZcUQ2bXE3bGktYS1XTWFVUGZPSDlZWXdDd0NGY3pYeldHeTJfMXdYcFY2aFJ4YnByVlRGd0l1ckE?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "¿A cuánto puedes comprar y vender dólares este lunes? Así cotizan el tipo de cambio oficial y paralelo",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMkhPQXA3T21sekpSUkl4RndFSjRUbk5VWHFxZm9hbU1aeVhoVFJEeUJuME1ZeVRqNVZfbkF6b3pUd3F1X3J3a2U3T1BSZDFibTZDbGdGcXpESkhTSklGMkxFWUtHbjBxbEJ2RkZBWDZMRG94Rk43M25zeDJ2c2huZm5lUlpYNUYyeVdIVWliSkJZakZJNmtDV2c0bnJTYkZRS1FpTFY0bmZSQkphMzdwaHhGd0NnQVljakVpWEUwYzM4YXVjdWhMWXBmX3NaQTl4VmhJcXlMdDNaeDlCdWVjZW4yUmE?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Tras haber roto la barrera de los Bs 12, el dólar baja y empieza la semana en Bs 11,91",
-    "fuente": "Visión 360",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbk9JMGhFM2JteVZhd2ZOcUhwclhVaGdONGJjSnFOdExDY24xNm9fUGg0Z1JVYUtvWGoxcllTWVhHd0VVaVF6UE91cl93UkJsVG5seXdJWFUwVGxFdzFyUGZTX3VIckYtLWdpcTgzWm5SVDdWM0V3NXBmLTVfR2ktdDg3QzhZWm9RSzh4cVBQVkZHMjBxZVdMbE1wdXZaT3lzcDJ0VjAwT1VLay1JMGJveTFhNjVHY2NzN2VqSnp4d1lmQmRaem9YUkJNOHZENmdGS0HSAdcBQVVfeXFMT3NIVktjdDFwY0h0ODA5NF9aZ3kwclJQWGhJeXR6LTF4WGFvRWk3MXM3dDhGWGg4NGpjWnJ2VHBTVTE3VWtjODZRdUtBMktrSkJVWnRIVU1EZ21tNzR1clA4VFdrdVJqZm8yS2pUajBBTEpOblpTQmtNNmQybDA0MC1hd3VsVkM4VTlveHRSOEhLRDZWSldPZ3FncVpRdUhZVGxKbzc2dkNJczZYZ2U0dGdNb1JXQkUzcmQzZjVJYm1LbVp0R1dWSVBvSWJlSGxBMDVqVmZ6VjQ?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa las cotizaciones de inicio de semana en Bolivia",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1hhWmNqZUktZG1jeV9BX2p1eHUybGlYcDhndllrWjY5aUR0SVRNVV9WeEsxQXZHX0RhT2xsRXV4cFBZTXZsbGRLM0xaVFVkZVdmc2lVSHZEVnFONmhDX2k2R0t3UEduaTN1bTQ2UUNNSnllQ1dDLTduZmRQMnhqR0h6ZjRtdE85WF9mOGZwQzdLTzB3Ti1iRG5PWVdLeHJ3ZDdzTmtCdy1vNm5LUDBpN2FHc0ptVGM0RVl1X1ljZ25KVmVlUkFGRHhtT0dJZlplenJsUGJwZzI?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "El Gobierno proyecta cerrar 2026 con $us 4.500 millones en Reservas Internacionales",
-    "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0hhUGVPeEhzWnhrRjVBNGxHWmtyX203NGtXRXZkOE14SXhPeTJqTWVTNWNzUEo4RzJTbHVNNk5kZkxBNXNiRkc5VXhPNWV5LWhkbkRLTVhDaVRwbGZudElYa0k2MG5YX0ticUtRbm9RZTBZOFNCS2E0eUotNVlaNWp4ZFEyUU9GcE04TGYwQnZPRkNhSmM1bzFPSWRzeUlReFp6NDZCZXpIdw?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Doria Medina dice que Paz se “jacta” y le recuerda que los $us 2.000 millones en reservas son resultado de créditos",
-    "fuente": "Visión 360",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSl9PSVVwOXNMM1hud3Q2N3Y1WFRCcDZDLUo2NHJ3NnM4WFhpTXppYXlIcXcyd2hjMHpXUm5HZ21GcDhOeEVmSHYtdkh6aUthTEJBUVN2T1U2b3NFVVNhUDZRdC1fd0RaNEx0a1Fndm52WWpsbldsczFQeTBqckJXTFVQbXhPdk0tMk40RC1oeTZkMjFSeDB2clZTRGtaYmlQX1ZRUUU4ek1IekJTaEx0TXFjVVRJYzFGUDZTQVVQV0JYblhydk13eXBMZHBaT2ZiZGFJVXdDWTRaZnJkTWp6WlJSdjdlUHRhZlAzUjNZN3IzdjBZMDE2Zlhn0gH6AUFVX3lxTE5KX09JVXA5c0wzWG53dDY3djVYVEJwNkMtSjY0cnc2czhYWGlNemlheUhxdzJ3aGMweldSbkdnbUZwOE54RWZIdi12SHppS2FMQkFRU3ZPVTZvc0VVU2FQNlF0LV93RFo0THRrUWd2bnZZamxuV2xzMVB5MGpyQldMVVBteE92TS0yTjRELWh5NmQyMVJ4MHZyVlNEa1piaVBfVlFRRTh6TUh6QlNoTHRNcWNVVEljMUZQNlNBVVBXQlhuWHJ2TXd5cExkcFpPZmJkYUlVd0NZNFpmcmRNanpaUlJ2N2VQdGFmUDNSM1k3cjN2MFkwMTZmWGc?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
     "titular": "Bonos de carbono: Bolivia busca generar divisas con sus bosques en pie",
     "fuente": "El Deber",
     "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHJubEFQajRFS3VBNFEyMjBKYWdnbGN0c2xwQ29wbGE2NUN5SlRSSU00UTg1dzBsZnpEbXZlY3kzTGdVdDdTemEzcXV6N2tpNm0xS1E0QVVuRnBYenBHWi1jZUhXenRXTXlYODRYSnVFQ1U1U3BRY1JmU0N0NlhhTG5HQU9LbjVWQ2Y0cDNXN0pEWnZkRDBKRWRn?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Doria Medina advierte que nivel de reservas se logró con créditos",
-    "fuente": "Brújula Digital",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUW4zR05CZTI0ak9tdkR0aTYxa0pCUS1zWHVuZEU2Y0I4OFViVV82Y1p2Z0xxdktGR2xGZTAySWUtSmhYdVE2VHA2RUVVZlNqMlhvR2daM1VKMjhvVlNyQzVLaVYzV0pNa2p0Rm90cXFNbHRhaFgxdWRjdVJ2eWxFcHo0eXpEOWVnOGdFWUdpMC1PeS1tUzVHaVROVG52bXp0bk9pR2gxV2RfMlN1bWRjMF9yYU5ZRFVLNUE?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Ley de Inversiones: Quiroga pide suprimir impuesto al capital, sacar el \"corralito\" cambiario y garantizar arbitraje internacional",
-    "fuente": "La Voz de Tarija",
-    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQm52MksxdTZmdTI1ZlBoczZtNTdxUmNMT1dpVXVpNzdNaUdIR3ppWEtnbnIwbFh4VzNNOGVuRC0wMGlxbWItaHJndjg1S1NBOU0tQWdYSTBleDBkbDUxeGNoS1JkM2o3aGt3NVY1RUh6cEQ4bjV4bS1mOWNrNFdKRkpGbWxFaEJRWHlMV29HNGdtYlExVmJ6U0dfVDZLaFpJVHdrblNuaURENWdxamJRVXQ5aWZGa1hhM05aLXlQOC1HVTQtV0twdDdDa3BDZi1CR1F1anluaHI2ZWxLXzhCem5ETGVjQVIyNC1UUmM5aUVsaWhTYWxv?oc=5"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titular": "Libre plantea una Ley de Inversiones con libre flujo de divisas, arbitraje y rebaja de impuestos",
-    "fuente": "Correo del Sur",
-    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYUJ3RHBsMHU5NHJRYUVwSHNXY00wT2FYQklJazd5Q1EtQU53MTBCWGtNMmd0bDRXdDRLWUp4OE1TM0FJT0h1VTRZZ0tvMWltc24yVzVuRU5YcEJCSnFCb0FVbnpBQ2Nyb0lfLWVKcTI5dFFQZVFmUC15WFhUYzlnV1Juek53X2NSd1FnTGJhMkdRc0FlLThRNnZPN3RWbjJqYUR3WmdqRnhyM2dzOV9UNlZoNjg1eEhScHdSNDBxV0pvSUhWZFp2bmVKaGljdUUtNk9BYUxjTkRZdUU?oc=5"
   },
   {
     "fecha": "2026-12-14",
@@ -374,6 +344,72 @@ const NOTICIAS_AUTOMATICAS = [
     "titular": "Dólar paralelo en Bolivia: así cotiza para la compra y venta este lunes",
     "fuente": "Red Uno",
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlFpbERxbFNYLU1uYklDTzdJVTBTQ1Bkb1d4bTl2UUZ1S04tenEwSjE2cnpGZXRlaF9LWk5CeUxnVGZ3OTdQR1NJSEdyTzJnWnctdmJMc0xqWDFVUnNBOTZlWkVEdzdDU0lKcW4xdUhyaUNmSUUyclAxV1A5Wk5sQkk0TXg5eDY2eFZmbFZsamtyTUU2bVR4M0hmUjltODlITkNjVDgtS01KNXE5TzRoUV9najdUMkJJaHVEOQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Libre plantea una Ley de Inversiones con libre flujo de divisas, arbitraje y rebaja de impuestos",
+    "fuente": "Correo del Sur",
+    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYUJ3RHBsMHU5NHJRYUVwSHNXY00wT2FYQklJazd5Q1EtQU53MTBCWGtNMmd0bDRXdDRLWUp4OE1TM0FJT0h1VTRZZ0tvMWltc24yVzVuRU5YcEJCSnFCb0FVbnpBQ2Nyb0lfLWVKcTI5dFFQZVFmUC15WFhUYzlnV1Juek53X2NSd1FnTGJhMkdRc0FlLThRNnZPN3RWbjJqYUR3WmdqRnhyM2dzOV9UNlZoNjg1eEhScHdSNDBxV0pvSUhWZFp2bmVKaGljdUUtNk9BYUxjTkRZdUU?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Ley de Inversiones: Quiroga pide suprimir impuesto al capital, sacar el \"corralito\" cambiario y garantizar arbitraje internacional",
+    "fuente": "La Voz de Tarija",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQm52MksxdTZmdTI1ZlBoczZtNTdxUmNMT1dpVXVpNzdNaUdIR3ppWEtnbnIwbFh4VzNNOGVuRC0wMGlxbWItaHJndjg1S1NBOU0tQWdYSTBleDBkbDUxeGNoS1JkM2o3aGt3NVY1RUh6cEQ4bjV4bS1mOWNrNFdKRkpGbWxFaEJRWHlMV29HNGdtYlExVmJ6U0dfVDZLaFpJVHdrblNuaURENWdxamJRVXQ5aWZGa1hhM05aLXlQOC1HVTQtV0twdDdDa3BDZi1CR1F1anluaHI2ZWxLXzhCem5ETGVjQVIyNC1UUmM5aUVsaWhTYWxv?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Doria Medina advierte que nivel de reservas se logró con créditos",
+    "fuente": "Brújula Digital",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUW4zR05CZTI0ak9tdkR0aTYxa0pCUS1zWHVuZEU2Y0I4OFViVV82Y1p2Z0xxdktGR2xGZTAySWUtSmhYdVE2VHA2RUVVZlNqMlhvR2daM1VKMjhvVlNyQzVLaVYzV0pNa2p0Rm90cXFNbHRhaFgxdWRjdVJ2eWxFcHo0eXpEOWVnOGdFWUdpMC1PeS1tUzVHaVROVG52bXp0bk9pR2gxV2RfMlN1bWRjMF9yYU5ZRFVLNUE?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Doria Medina dice que Paz se “jacta” y le recuerda que los $us 2.000 millones en reservas son resultado de créditos",
+    "fuente": "Visión 360",
+    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSl9PSVVwOXNMM1hud3Q2N3Y1WFRCcDZDLUo2NHJ3NnM4WFhpTXppYXlIcXcyd2hjMHpXUm5HZ21GcDhOeEVmSHYtdkh6aUthTEJBUVN2T1U2b3NFVVNhUDZRdC1fd0RaNEx0a1Fndm52WWpsbldsczFQeTBqckJXTFVQbXhPdk0tMk40RC1oeTZkMjFSeDB2clZTRGtaYmlQX1ZRUUU4ek1IekJTaEx0TXFjVVRJYzFGUDZTQVVQV0JYblhydk13eXBMZHBaT2ZiZGFJVXdDWTRaZnJkTWp6WlJSdjdlUHRhZlAzUjNZN3IzdjBZMDE2Zlhn0gH6AUFVX3lxTE5KX09JVXA5c0wzWG53dDY3djVYVEJwNkMtSjY0cnc2czhYWGlNemlheUhxdzJ3aGMweldSbkdnbUZwOE54RWZIdi12SHppS2FMQkFRU3ZPVTZvc0VVU2FQNlF0LV93RFo0THRrUWd2bnZZamxuV2xzMVB5MGpyQldMVVBteE92TS0yTjRELWh5NmQyMVJ4MHZyVlNEa1piaVBfVlFRRTh6TUh6QlNoTHRNcWNVVEljMUZQNlNBVVBXQlhuWHJ2TXd5cExkcFpPZmJkYUlVd0NZNFpmcmRNanpaUlJ2N2VQdGFmUDNSM1k3cjN2MFkwMTZmWGc?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Doria Medina ante aumento de reservas: “Bolivia no debería pasar de vivir del gas a vivir de los créditos”",
+    "fuente": "EL DÍA - Noticias de Bolivia para el mundo",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeG0xZTNOa0dWNVpQUnk3ZE03QThQZ1NfdUcwTzgyM0U0R05LQ0M5U1RrN0lZVmVBeThsbFNvX3FfczdtODFmdHI5Zk1faFpNVXlWOTNXQVlsQ09ReXItWkI4UDhUNUttdzdwYmdYS1A5VzZQTE1RWkU4aGhVZ3oyRllBNnN4dk1TQlpxNlh0WUdOdkhqaE5JUDZwdzZkV3ZlblVydy1SVHpNNXhoX0RXVGhJdUJ3UkZKa29GZHRIekw0WEFuQ2NZUHZMQU42ZWNRSUxIdDVLcUNlM3JMQnJxSVNiOA?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa las cotizaciones de inicio de semana en Bolivia",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQ1hhWmNqZUktZG1jeV9BX2p1eHUybGlYcDhndllrWjY5aUR0SVRNVV9WeEsxQXZHX0RhT2xsRXV4cFBZTXZsbGRLM0xaVFVkZVdmc2lVSHZEVnFONmhDX2k2R0t3UEduaTN1bTQ2UUNNSnllQ1dDLTduZmRQMnhqR0h6ZjRtdE85WF9mOGZwQzdLTzB3Ti1iRG5PWVdLeHJ3ZDdzTmtCdy1vNm5LUDBpN2FHc0ptVGM0RVl1X1ljZ25KVmVlUkFGRHhtT0dJZlplenJsUGJwZzI?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Tras haber roto la barrera de los Bs 12, el dólar baja y empieza la semana en Bs 11,91",
+    "fuente": "Visión 360",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbk9JMGhFM2JteVZhd2ZOcUhwclhVaGdONGJjSnFOdExDY24xNm9fUGg0Z1JVYUtvWGoxcllTWVhHd0VVaVF6UE91cl93UkJsVG5seXdJWFUwVGxFdzFyUGZTX3VIckYtLWdpcTgzWm5SVDdWM0V3NXBmLTVfR2ktdDg3QzhZWm9RSzh4cVBQVkZHMjBxZVdMbE1wdXZaT3lzcDJ0VjAwT1VLay1JMGJveTFhNjVHY2NzN2VqSnp4d1lmQmRaem9YUkJNOHZENmdGS0HSAdcBQVVfeXFMT3NIVktjdDFwY0h0ODA5NF9aZ3kwclJQWGhJeXR6LTF4WGFvRWk3MXM3dDhGWGg4NGpjWnJ2VHBTVTE3VWtjODZRdUtBMktrSkJVWnRIVU1EZ21tNzR1clA4VFdrdVJqZm8yS2pUajBBTEpOblpTQmtNNmQybDA0MC1hd3VsVkM4VTlveHRSOEhLRDZWSldPZ3FncVpRdUhZVGxKbzc2dkNJczZYZ2U0dGdNb1JXQkUzcmQzZjVJYm1LbVp0R1dWSVBvSWJlSGxBMDVqVmZ6VjQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "¿A cuánto puedes comprar y vender dólares este lunes? Así cotizan el tipo de cambio oficial y paralelo",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMkhPQXA3T21sekpSUkl4RndFSjRUbk5VWHFxZm9hbU1aeVhoVFJEeUJuME1ZeVRqNVZfbkF6b3pUd3F1X3J3a2U3T1BSZDFibTZDbGdGcXpESkhTSklGMkxFWUtHbjBxbEJ2RkZBWDZMRG94Rk43M25zeDJ2c2huZm5lUlpYNUYyeVdIVWliSkJZakZJNmtDV2c0bnJTYkZRS1FpTFY0bmZSQkphMzdwaHhGd0NnQVljakVpWEUwYzM4YXVjdWhMWXBmX3NaQTl4VmhJcXlMdDNaeDlCdWVjZW4yUmE?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "El dólar arranca al alza y Bolivia sigue bajo presión cambiaria",
+    "fuente": "Identidad Correntina",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTUY0Mld2QURfMGxMaFNSOFFob1g5T2lybGZHUVRvTzlDdzNYbGktMVdLdExQdDkyRUxYWERiQk5uRnByVmEwZDVoTDUwYjdTVEdvV3AxTTY1TVQzWnBBbWFpZkxpUnlVZVhTQ242SUNJcE9nRWpoTlptSGJ0b2doLTNZcUQ2bXE3bGktYS1XTWFVUGZPSDlZWXdDd0NGY3pYeldHeTJfMXdYcFY2aFJ4YnByVlRGd0l1ckE?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "Uyuni-Hito 60: cuatro licitaciones fallidas con crédito aprobado",
+    "fuente": "elpost.com.bo",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdnA0RGxiT2dnVXVldW11b0szeEJCN0xMOXBESk1oSWlRMVJSd0F0d2E3XzFfTnIzc2s4amwwSnFXb0ZyVGRCRU54WjltcXg4bGpzaXUwMkNXV2N0ZTI5MkRIMUFVQUx0cFdzQUhXNktFbUZHaGp4RXU5RHYxRFV5NnE1NmV0SzJKV29PandqU19rRGh3TWhHM1A0YTZBdw?oc=5"
+  },
+  {
+    "fecha": "2026-12-14",
+    "titular": "El Gobierno proyecta cerrar 2026 con $us 4.500 millones en Reservas Internacionales",
+    "fuente": "eju.tv",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0hhUGVPeEhzWnhrRjVBNGxHWmtyX203NGtXRXZkOE14SXhPeTJqTWVTNWNzUEo4RzJTbHVNNk5kZkxBNXNiRkc5VXhPNWV5LWhkbkRLTVhDaVRwbGZudElYa0k2MG5YX0ticUtRbm9RZTBZOFNCS2E0eUotNVlaNWp4ZFEyUU9GcE04TGYwQnZPRkNhSmM1bzFPSWRzeUlReFp6NDZCZXpIdw?oc=5"
   },
   {
     "fecha": "2026-12-13",
@@ -413,27 +449,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-11",
-    "titular": "Dólar en Bolivia cerró a Bs 12,00 tras varias variaciones",
-    "fuente": "La Patria Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGZ3dlBSMjFtU25LTFlsTWQ2bVVoVEVrNXNXUTJmY0FMZ3JnOGQyR1hEV3YzSl9HU3FXMDUxcEpqcWkzX1F5VWNVRm9GaDEzMTZwQ05Idm5GdDlSdVdaTDhUSDhlSEFYdXNUZnlDekY3MkNlYkZVcmI4RkU3QlVVRkxoNjExSi11UW0yNEllb3U?oc=5"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titular": "¿A cuánto cerró el dólar paralelo este viernes? Así se movieron las cotizaciones durante la semana",
+    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa las cotizaciones de cierre de semana en Bolivia",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOVhPU2I5Q3djU1JhRlVTUTFhTnBHUUE1dXh0X2NhbE9lY2o1OGJLMkhGU0RMZk00UG5LMEgyOWFLTGdpZUlrZHhZRzg3Qnd6b3JJdi1Gc0ppQnRwQVdoZ2Zvb2lmSTFsd2RuZHJSSWtFN0x2a2F2QkZER1NTODFvYkxQc3loSV9QM0FsYVdqYm1mN1c2dmljUHJwYTFHZy1DZ2RUTkhUaW93clhoWEk5VkkyZzVZd1NNSlNwOGR0MjNyWTEydWljWHNyb25pckttYVh0ZkFqbUNPdXpESmYw?oc=5"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titular": "Bolivia y el BID firman acuerdo por 5.720 millones de dólares para \"recuperar\" la economía",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkRBTUhaU25SXzlYQmhWbEE1S0NYLVBEOGV5RFVWTjU0dlFFakNwc3ZLaHlFY3dBVkN2dWkycEdWUDl3eVE4LTQxUlg0N25JbUN5UmNuLXdFNU0tcGlmU2w1Q3hfUGw4Ni1ITERNcGRaVWhqZi1KR2JaY3kzWmQ4X2dEZkc5SDc4QkRoSVBhZWJpeHF1b0lWU0pQb1NZeTlqdVRreURmU3hiNUF5cmRCWFM5bUNjVkluRTlsLXlUNFdWZDVlRlhYOS1lQnJCbGFCYUtJdw?oc=5"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titular": "¿El dólar está más barato? Compara los precios oficial y paralelo en Bolivia",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUFwS3pWeUEzM0pGYmtGclhGa2xwSDBjTmplVkR5ck81QzJtLXEtZXFpSVBfMXR1NkxOU3phZVpYak1tSTlZZVdfRGhodmRYVDk3RVZ2Y1IxR0lhVW9rVVcxMk5Bb0JZTUhRX1RoY01MOG5HeGdRWnlBM2V4dDc4aWJic0tVRDJYWmxNak8wbVBIck9lSnhfX3BYUkVROFJqRXFaRUZNM1lJRU5zU0Y2bnZ6Nmk1TVVIRmtfdU9RTGdJRVU?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2JXdktaelFmdGdGaEYzamFoZU9sb0VtQ3ZuZHBzUExtVV92N3A3YmlZR3dvazMzVzdnX0hGV0VpTGZIWmF1bTZrN195amptNWJSb1o1a1RFWk1wc2VTcE54cWY3Wllfak5leVNLVGFMZlVJVFRuWjVDX0p1emxTT3piSUNWenZ1NXIwUWpndHg2SWlKdmwyWU5lOW4xNmJqd0NYR3J3dWFzUlhfeE1VWThSaHNQTjZ6UXRGMHdiZHVjNTlBRGFZRHhFelFneUtyLUpla1BsNE8?oc=5"
   },
   {
     "fecha": "2026-12-11",
@@ -443,9 +461,27 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-11",
-    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa las cotizaciones de cierre de semana en Bolivia",
+    "titular": "¿El dólar está más barato? Compara los precios oficial y paralelo en Bolivia",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2JXdktaelFmdGdGaEYzamFoZU9sb0VtQ3ZuZHBzUExtVV92N3A3YmlZR3dvazMzVzdnX0hGV0VpTGZIWmF1bTZrN195amptNWJSb1o1a1RFWk1wc2VTcE54cWY3Wllfak5leVNLVGFMZlVJVFRuWjVDX0p1emxTT3piSUNWenZ1NXIwUWpndHg2SWlKdmwyWU5lOW4xNmJqd0NYR3J3dWFzUlhfeE1VWThSaHNQTjZ6UXRGMHdiZHVjNTlBRGFZRHhFelFneUtyLUpla1BsNE8?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeUFwS3pWeUEzM0pGYmtGclhGa2xwSDBjTmplVkR5ck81QzJtLXEtZXFpSVBfMXR1NkxOU3phZVpYak1tSTlZZVdfRGhodmRYVDk3RVZ2Y1IxR0lhVW9rVVcxMk5Bb0JZTUhRX1RoY01MOG5HeGdRWnlBM2V4dDc4aWJic0tVRDJYWmxNak8wbVBIck9lSnhfX3BYUkVROFJqRXFaRUZNM1lJRU5zU0Y2bnZ6Nmk1TVVIRmtfdU9RTGdJRVU?oc=5"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titular": "Bolivia y el BID firman acuerdo por 5.720 millones de dólares para \"recuperar\" la economía",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkRBTUhaU25SXzlYQmhWbEE1S0NYLVBEOGV5RFVWTjU0dlFFakNwc3ZLaHlFY3dBVkN2dWkycEdWUDl3eVE4LTQxUlg0N25JbUN5UmNuLXdFNU0tcGlmU2w1Q3hfUGw4Ni1ITERNcGRaVWhqZi1KR2JaY3kzWmQ4X2dEZkc5SDc4QkRoSVBhZWJpeHF1b0lWU0pQb1NZeTlqdVRreURmU3hiNUF5cmRCWFM5bUNjVkluRTlsLXlUNFdWZDVlRlhYOS1lQnJCbGFCYUtJdw?oc=5"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titular": "¿A cuánto cerró el dólar paralelo este viernes? Así se movieron las cotizaciones durante la semana",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOVhPU2I5Q3djU1JhRlVTUTFhTnBHUUE1dXh0X2NhbE9lY2o1OGJLMkhGU0RMZk00UG5LMEgyOWFLTGdpZUlrZHhZRzg3Qnd6b3JJdi1Gc0ppQnRwQVdoZ2Zvb2lmSTFsd2RuZHJSSWtFN0x2a2F2QkZER1NTODFvYkxQc3loSV9QM0FsYVdqYm1mN1c2dmljUHJwYTFHZy1DZ2RUTkhUaW93clhoWEk5VkkyZzVZd1NNSlNwOGR0MjNyWTEydWljWHNyb25pckttYVh0ZkFqbUNPdXpESmYw?oc=5"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titular": "Dólar en Bolivia cerró a Bs 12,00 tras varias variaciones",
+    "fuente": "La Patria Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGZ3dlBSMjFtU25LTFlsTWQ2bVVoVEVrNXNXUTJmY0FMZ3JnOGQyR1hEV3YzSl9HU3FXMDUxcEpqcWkzX1F5VWNVRm9GaDEzMTZwQ05Idm5GdDlSdVdaTDhUSDhlSEFYdXNUZnlDekY3MkNlYkZVcmI4RkU3QlVVRkxoNjExSi11UW0yNEllb3U?oc=5"
   },
   {
     "fecha": "2026-12-10",
@@ -479,51 +515,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-09",
-    "titular": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria",
-    "fuente": "ANF Agencia de Noticias Fides Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "¿Bajó el dólar en Bolivia? Así cotizan el tipo de cambio oficial y el mercado paralelo este miércoles",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWl0d2VpYl94aE9Cem1vN2JVdVlqRmJKT0t2dHJYdWlHMlFvRjZ6YXpOOUlNTVI1Z1EyanJmemJoWC05d1oyZjRtRFc5TFJyNlVmc3BJQmlaNE9XdHhQMTQ1MUNHNnI3N0VHTTJMM0pNQS1JU0VZNlJpNGlrZ3MxNDl5TjQyMlFSQnJKUDZ5UHREd3ZyNUlHZzNSVWFFYmJDeC05bGNIa0oxaEY3Wi1PcGJ1MktBUm9OWVgxN1p4S2wzcElka18xdWllUWJtMlFlYWc4ZmJQc2ltbFZlWkpiQ2FNVQ?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "El BCB anuncia circulación de nuevos billetes de la serie B",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlRUa2xfZzVFS211QlNvMFd5WXUtckd0WUEyTU12NGlpU3NhbjJWN1BpZGpCQmMzdHFVNlZnNHBNc0JOVFFZcmxrS1lsVmF2QWZoREpJU3hVaHp4LXhPdjV3eHhiU3Mtc1cycElCemlqbzk3NVBEemFON1luSnBKYmFMUUVrV0lLTlByeE42U3ktUmJzRGgwYWF2d043VXBaZFQ5azFqZFd6X0ZYSXc?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "El BCB reporta más de $us 1000 millones en reservas y espera el segundo desembolso del FMI",
-    "fuente": "Los Tiempos",
-    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVldCdXRXNWFJNHk2X0N5M0hETzJBcjVkanFKNjlvWXlobUdZTFo2akRkaFlVMmFELTUxTElSRHFsV0FLMU9FTVlORGJaXzZHVFZsUi1pWmVkYkgzdW5FVDZid3ZqNnRlS19BMVA1S08zUlNFUDRVQ2dLT2RzV1RuTEkzSUViQTZ2cE8zbXhYMFByNFJqN0VxeUhOdHlwWElQUkZJWDhCUV9QRmdoaklfOFAzNmE2LW5yUHBWZ3JWd1N4VElRYnc?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "Morales anuncia créditos para transportistas y reuniones de socialización",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjZCczN4Yk9OQXQyczZhZVJLZ0MwTzlTY2JoWXdFeWdRRklWVzA2M0hCZ1lMWGVfTGlCd0xiZWNmd2pXRXhtOExZTEkxVWtjQ0dEUXZ2clp1ZDhGaDBPdFc4aTZhRlNuc2Vsd2dFZHNKMFcwbUFranB5N2YzSE1qVUs3Tk1rWFhxRVZhdjIwS0tOZlM4bGVkenZCdUJNc21iblNjQlFHZmpnZGdwZ2h1LU5KOXpQa3oxWGY1ZlRkby0?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "BCB lanza nuevos billetes de la Serie B en Bolivia",
-    "fuente": "La Patria Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNERoNUtUNGJ3NkRVbUlseVBSbHI4NzVqSUh6U2sxa0lqa3RibFZXSXU3S1Y3T3FtTUpod1VDLTBPREYxNUhPXzVnSDB6b2U5WnREN3pSLVA5RzR4SXljM1R5RkVOX2VMSkdTenZNTGc3dXJGQVNLaGgtYVFoVzEzV3ZyN1g5MmJtb2VHTHptbnU?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "A 10 meses del siniestro aéreo, el BCB levanta inhabilitación y pone en plena circulación billetes de la Serie B de diversos cortes",
-    "fuente": "Visión 360",
-    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ2dhMGNWbnpqYlF1SjJ0Y094c2w5akhEN01JanNGUFI4bnRySldNdWR0NkxpRWRkYlhncy1XTnNfZTlVTlRGaTFNV3o5MVRHdUFJc1k1a3NkaFQxbWJRVDJSbVUwUTVVSDFfTGszS1N6SmliWlVCcENBeEJpZHY0NjZwS0NxY0JjXzlhZUNQNTBaeHhVMDBlVk9YQ2g4T3dDMjlKMWpPUjRMLTNqV0VneW0wSFFFRUlwOW5JRHRqeVZaUzQ2dTQxZnVsMDQ4Q2tVd2JZRndzNlh3YklTT080bC1tSWpuRm95QTVxTVJuV3lvUVVxa2JaR1JNNUFUMzVjUm03bjVKbU85YWxjdVHSAZMCQVVfeXFMTl9NRkM4aDZZN2FxTVpyUzE5dG42c3ZVRWxlLUxyWFlBV3pfQmxOdlltMk8zUU1JU1VUV3MybHNpeFkwRjNUNV9QOEhiOGs0bHlPNkF0S1p6RUg1YmlJSjdDX2daellDNEd0ckwyWVgzblREQlZwUGM3VGEzTGhTSHdvWjhHVXZLWDhpQ3F1aEtXdG1RNHU3SWhPeWVmWk9rQnpIejNZaDZtZjhkempZZWRUT2hqc1RaNEp2TWVNUDlLblR6ZjNHZUhQT2RfWkswTDdpZjhCd3ZBSE9oOXZIbnIwNl92dkNzaExzQkNXSUNNVzRCLXBqMmdONnNzdGY5QkdNYXhPZTNKeDJjNllMNnhCRGc?oc=5"
-  },
-  {
-    "fecha": "2026-12-09",
-    "titular": "De importadores a exportadores: el tipo de cambio flexible empuja a las empresas bolivianas a mirar afuera",
-    "fuente": "Economy Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODBwaGxHN0dsZjI3SUlXamxuZDRVQmlFbWZheTdIMmZwV0ZITGw1WlZ3TnNCUjFDZHhCNzB0MHhZNzNlWmx3U1JHZUVaVU5URjNrbVdpOGU0OU5KUmtIemxEUE52YjBsdDBDUmJFQzYzaW9pcFhoODJVclRiZlBiVWpCcFpFNVlCWFRpa3pOUXNzMUlqRXlXQUNPTHQ0Umk5M3V5cTRFNTNFZjFRVXpSYXUwY0NlcmQ0eGZjclNfUEtWTVVuSkdBOGhSWHNYN1ZXdlB3VFI5QVR6YkhIUXAw?oc=5"
+    "titular": "Mientras Washington respalda a Paz, los dirigentes sindicales del transporte boliviano buscan un acuerdo sobre el decreto del FMI relativo al diésel",
+    "fuente": "World Socialist Web Site",
+    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b01NSnJVTGtwU1Q3VFgySkd2dU5mT0doWkdpMlUzNlk1S3c2WDhISTR1ZmxnOUg1Z2xuMUJBTm5PalBrREgwLUE4d0pIYjJrNDR1RU9zMkNtV3RUYmVsNU1xRjBwdDJt?oc=5"
   },
   {
     "fecha": "2026-12-09",
@@ -533,9 +527,21 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-09",
-    "titular": "Mientras Washington respalda a Paz, los dirigentes sindicales del transporte boliviano buscan un acuerdo sobre el decreto del FMI relativo al diésel",
-    "fuente": "World Socialist Web Site",
-    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55b01NSnJVTGtwU1Q3VFgySkd2dU5mT0doWkdpMlUzNlk1S3c2WDhISTR1ZmxnOUg1Z2xuMUJBTm5PalBrREgwLUE4d0pIYjJrNDR1RU9zMkNtV3RUYmVsNU1xRjBwdDJt?oc=5"
+    "titular": "De importadores a exportadores: el tipo de cambio flexible empuja a las empresas bolivianas a mirar afuera",
+    "fuente": "Economy Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODBwaGxHN0dsZjI3SUlXamxuZDRVQmlFbWZheTdIMmZwV0ZITGw1WlZ3TnNCUjFDZHhCNzB0MHhZNzNlWmx3U1JHZUVaVU5URjNrbVdpOGU0OU5KUmtIemxEUE52YjBsdDBDUmJFQzYzaW9pcFhoODJVclRiZlBiVWpCcFpFNVlCWFRpa3pOUXNzMUlqRXlXQUNPTHQ0Umk5M3V5cTRFNTNFZjFRVXpSYXUwY0NlcmQ0eGZjclNfUEtWTVVuSkdBOGhSWHNYN1ZXdlB3VFI5QVR6YkhIUXAw?oc=5"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titular": "A 10 meses del siniestro aéreo, el BCB levanta inhabilitación y pone en plena circulación billetes de la Serie B de diversos cortes",
+    "fuente": "Visión 360",
+    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQ2dhMGNWbnpqYlF1SjJ0Y094c2w5akhEN01JanNGUFI4bnRySldNdWR0NkxpRWRkYlhncy1XTnNfZTlVTlRGaTFNV3o5MVRHdUFJc1k1a3NkaFQxbWJRVDJSbVUwUTVVSDFfTGszS1N6SmliWlVCcENBeEJpZHY0NjZwS0NxY0JjXzlhZUNQNTBaeHhVMDBlVk9YQ2g4T3dDMjlKMWpPUjRMLTNqV0VneW0wSFFFRUlwOW5JRHRqeVZaUzQ2dTQxZnVsMDQ4Q2tVd2JZRndzNlh3YklTT080bC1tSWpuRm95QTVxTVJuV3lvUVVxa2JaR1JNNUFUMzVjUm03bjVKbU85YWxjdVHSAZMCQVVfeXFMTl9NRkM4aDZZN2FxTVpyUzE5dG42c3ZVRWxlLUxyWFlBV3pfQmxOdlltMk8zUU1JU1VUV3MybHNpeFkwRjNUNV9QOEhiOGs0bHlPNkF0S1p6RUg1YmlJSjdDX2daellDNEd0ckwyWVgzblREQlZwUGM3VGEzTGhTSHdvWjhHVXZLWDhpQ3F1aEtXdG1RNHU3SWhPeWVmWk9rQnpIejNZaDZtZjhkempZZWRUT2hqc1RaNEp2TWVNUDlLblR6ZjNHZUhQT2RfWkswTDdpZjhCd3ZBSE9oOXZIbnIwNl92dkNzaExzQkNXSUNNVzRCLXBqMmdONnNzdGY5QkdNYXhPZTNKeDJjNllMNnhCRGc?oc=5"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titular": "BCB lanza nuevos billetes de la Serie B en Bolivia",
+    "fuente": "La Patria Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNERoNUtUNGJ3NkRVbUlseVBSbHI4NzVqSUh6U2sxa0lqa3RibFZXSXU3S1Y3T3FtTUpod1VDLTBPREYxNUhPXzVnSDB6b2U5WnREN3pSLVA5RzR4SXljM1R5RkVOX2VMSkdTenZNTGc3dXJGQVNLaGgtYVFoVzEzV3ZyN1g5MmJtb2VHTHptbnU?oc=5"
   },
   {
     "fecha": "2026-12-09",
@@ -544,46 +550,40 @@ const NOTICIAS_AUTOMATICAS = [
     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTjVHNkE4WWlPNHVZeFNZOWlzVkYxLXFBeHpJcFMzSWZ6Wm9oS0I4VklUWmhBaUJlTEdUT0l5bUdnSmtFWGw3R1V4YUhkSERSVGZRMFdRTC1WSkNLdGY3cUpnTFZTY1FMbnlhNnNyRmtBdjBOakRUaE1mOUZWYm5UbUpmckRGbTEwU3l2ZEt2cFV6N2taWnQxdUhrdU12UmMwckotYTlnU0R5bDRCRWdxZXcyX2tMZjlraDJtMkoyOVFXODA4YkpWRDJiczNRa202QWlrSlhHWE1YUQ?oc=5"
   },
   {
-    "fecha": "2026-12-08",
-    "titular": "¡Atención profesionales! El BCB abre postulaciones para tres puestos clave hasta el 14 de diciembre",
+    "fecha": "2026-12-09",
+    "titular": "El BCB reporta más de $us 1000 millones en reservas y espera el segundo desembolso del FMI",
+    "fuente": "Los Tiempos",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVldCdXRXNWFJNHk2X0N5M0hETzJBcjVkanFKNjlvWXlobUdZTFo2akRkaFlVMmFELTUxTElSRHFsV0FLMU9FTVlORGJaXzZHVFZsUi1pWmVkYkgzdW5FVDZid3ZqNnRlS19BMVA1S08zUlNFUDRVQ2dLT2RzV1RuTEkzSUViQTZ2cE8zbXhYMFByNFJqN0VxeUhOdHlwWElQUkZJWDhCUV9QRmdoaklfOFAzNmE2LW5yUHBWZ3JWd1N4VElRYnc?oc=5"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titular": "El BCB anuncia circulación de nuevos billetes de la serie B",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLTlVUTBVWmZCaGd6S1JjZk1KTGhhQ0EzZmFhaXFXUnVxN0ZKcUJfTGd4ZlZaS3FwTXh6VGtNZGkycktlanl4eVlHalBtSE1WZ2JUSWVjWTRfSk1MTXo3NWw1cUlkWFJDUUVZTXFydndaeEp1M0xZSkt1bDRpSnUtVjlSYW05a2FOQUVsTUFzaUFKWjY2Tld3QVZlZzNTSXZITmlXMlVFeXVyeDlVVEZEcXR1R2hfQUpKYnZYdUZUM0VVUQ?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlRUa2xfZzVFS211QlNvMFd5WXUtckd0WUEyTU12NGlpU3NhbjJWN1BpZGpCQmMzdHFVNlZnNHBNc0JOVFFZcmxrS1lsVmF2QWZoREpJU3hVaHp4LXhPdjV3eHhiU3Mtc1cycElCemlqbzk3NVBEemFON1luSnBKYmFMUUVrV0lLTlByeE42U3ktUmJzRGgwYWF2d043VXBaZFQ5azFqZFd6X0ZYSXc?oc=5"
   },
   {
-    "fecha": "2026-12-08",
-    "titular": "El dólar sube en Bolivia y crece la tensión cambiaria",
-    "fuente": "Identidad Correntina",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFNabVlhUC1kYmpSeVZvck1QMGlublNBLUVCVzNhbllZRUNPaFgyUURHVDk0WExLcXh0ZjBVUlRpWUFKMzBsNmdvQmZGUzdpZmpCT3FZQXBRZGdmOUNucnd6V251Zkp4Si1Vdjhnamh2NzdEOVlkQjh6VXU2OHU4WWl3UVJVa05HZmZRVzlZbGEybjFuSnZnTWpDVkptWGdnd1Exa3VZbWlrSDdG?oc=5"
-  },
-  {
-    "fecha": "2026-12-08",
-    "titular": "Paz reconoce que abastecimiento de combustibles es un \"pendiente\" del Gobierno boliviano",
+    "fecha": "2026-12-09",
+    "titular": "¿Bajó el dólar en Bolivia? Así cotizan el tipo de cambio oficial y el mercado paralelo este miércoles",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa1l5Z29MaTFPYUpfN0J0NS03WHJhaHlLYldaQ3o5dmJuYS1XNEhvRWliME55amJpY1ozamNJdVc3RFhiM0ZaRmc5eVo3d2p4NUdnWE1jY0JKZEtaUWQ0akxwdWwyOVBkTVJZdVVLYjNmcDZQVVZWeEw3LXRWRDVPRVlsR3hrai1uYk5meVpCS0NsenNUNjYxSkZwN2RIUWNiZWo0bUVkVENXVjd3Y1pPMHBrc092ZDRhSm5sT1FLQ2VlRFU2Q0RBVlpkLTlUOXZVakE?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcWl0d2VpYl94aE9Cem1vN2JVdVlqRmJKT0t2dHJYdWlHMlFvRjZ6YXpOOUlNTVI1Z1EyanJmemJoWC05d1oyZjRtRFc5TFJyNlVmc3BJQmlaNE9XdHhQMTQ1MUNHNnI3N0VHTTJMM0pNQS1JU0VZNlJpNGlrZ3MxNDl5TjQyMlFSQnJKUDZ5UHREd3ZyNUlHZzNSVWFFYmJDeC05bGNIa0oxaEY3Wi1PcGJ1MktBUm9OWVgxN1p4S2wzcElka18xdWllUWJtMlFlYWc4ZmJQc2ltbFZlWkpiQ2FNVQ?oc=5"
   },
   {
-    "fecha": "2026-12-08",
-    "titular": "Exdirigente ratifica pedido de derogar el decreto 5716",
+    "fecha": "2026-12-09",
+    "titular": "Banco Central de Bolivia vende $us 35 millones a bancos a un tipo de cambio inferior al de la cotización diaria",
+    "fuente": "ANF Agencia de Noticias Fides Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQ2JTRVUzMjh5MDQ5UEpCakdyX2QzYTZseTREQUZCRW1kdEM0LUFENUtjRGZJTmo2YjVWOGt4eGFha19Hekc5dWc3RHdHZWQ3TmZoMUtMbGI2VmFTQUN2MkZZTFJleEtyWkNFWmtwM2ttZVJVaG9GR2JkeENkdGxGbXFnWHl6Y2d2Z1Y2TkNqTUJnMDdGSGhHNzBOR0hfejh4d2NNb21GUjB5c2lHNC1XaTJ0NGctVTJwYUxrUktad0FUUUV5eUxCRDhvRVZDdURnY3hHTS1VOXZ6X1ZiT2RrcjFQRQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-09",
+    "titular": "Morales anuncia créditos para transportistas y reuniones de socialización",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWxvYUw5N1NfX0RKMDZMWF9XdUNwTlJOcjROSjI4ZEhxNmxRTG9WNWNGYnB1X0NFYXhlbzBlZURGalNDOXFWUG9hSzdqQ1dMY1ZBTTE1ZHRkanZUTmxOMUZnU3RjTzh4YmVBUk5DbkFyTXlVMUdDN2xSV194blhRdmd6VWo1RHFRZ3ZobXpzanFNdU9wS2FLNTdoejYzLUhFM0NZUUszRQ?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjZCczN4Yk9OQXQyczZhZVJLZ0MwTzlTY2JoWXdFeWdRRklWVzA2M0hCZ1lMWGVfTGlCd0xiZWNmd2pXRXhtOExZTEkxVWtjQ0dEUXZ2clp1ZDhGaDBPdFc4aTZhRlNuc2Vsd2dFZHNKMFcwbUFranB5N2YzSE1qVUs3Tk1rWFhxRVZhdjIwS0tOZlM4bGVkenZCdUJNc21iblNjQlFHZmpnZGdwZ2h1LU5KOXpQa3oxWGY1ZlRkby0?oc=5"
   },
   {
     "fecha": "2026-12-08",
-    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa la variación de compra y venta de este martes",
+    "titular": "Bolivia espera recibir 14,6 millones de dólares por transporte de gas argentino a Brasil",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0VGOWJPNkVVTEF6WjI2UkQ2QzF0Uk15ZE95WHNDRnRtbXUycVBrRWdCOWc4N1hKbXVFX0JFOW51cDRnendwUFl4enFrR3BGYkp6Q20yOTk5U0xPZ255WjZHYmpxcDFzTHF5YVRPRnJtdUs2a0Y2ZlJ1bFJaYVVCaEhSY0FuWUZLNTNFcnV4cUdtQUFkTWtneWJFMThsZE15SFJMeUJVYm1MVUM0QUhxNHo3MVhXdU85bW5ubWNrcF95UmxndC1TWURiNDRXdW9iVlF3dGtn?oc=5"
-  },
-  {
-    "fecha": "2026-12-08",
-    "titular": "Bolivia encara un cambio cambiario en medio de incertidumbre y tensión económica",
-    "fuente": "Identidad Correntina",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHl3VWFWQUNzRmpfbl9XN0pXbXBHRmdUZlBBQUVoZWRiOUtLdDdmTGs4QjAtYUNEVmZod0xsMDZIX0lhdnppNmlSOWR1VEt2V1Q3c3RzSUthakdib2Zob1plTjk2Y1c3N2EtYU0zVHZrUE9mSWJDcDhITEFlclZYY09WOXdSY1hqTkhrWGMwdVBOUDVtVXJMUGoyTzVFQUJURENwODFsaVllOFJCTnlQdlR4ZG9SWGJ1bEFqaTZCdk9RalpzbjdlODZlN2FPZHVq?oc=5"
-  },
-  {
-    "fecha": "2026-12-08",
-    "titular": "¿Cómo se mueve el dólar en Bolivia? Revisa los valores de este martes",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkNJNElQa2ZOcXdldXVvV2I2VHhmaEw2cWF3QkhJRnFGOUtPZEhJdlFJbEhHQVFZelNnNFdndlVZVGFZbTFnbHhXNUg4SkJQRUxpUTFNRXAtZ0pEUFhPLXEzQl9WSllBdGpEVFcyXzFDMjAyS1N3RmZ6MktVbG5PZWZ5b29uRGJoQm80akp4ajJPTXpkMkJqRzhFWHByM09GX0RyZ3FhQVlja1R2elZvX0hINHFzNDVC?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHdZcnpidXpGR2dpbXVNc05KMUdwN25ydWY1b2l3MHROTm51NzFkZzRob3dRUTU4TnR1QnI0dFZoV3pXcmkwOFNxT2NYblFUbHlybmFQQWh0Wjk3WDBRNzgtX2JpTGhBTnZtU1poNmJZZVItbXdyNEhqakhjMV9PanJ6al9hOWFtQXRDckRQR1RrVEJDV2l3NV8xbU0zU0dEbVh0Q0xncGJlbjVjV2dPeWlCR25yek51U1VUbnZGZ3VEMUR4YW5fSXR1enpha3k2SFZUNQ?oc=5"
   },
   {
     "fecha": "2026-12-08",
@@ -593,9 +593,45 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-08",
-    "titular": "Bolivia espera recibir 14,6 millones de dólares por transporte de gas argentino a Brasil",
+    "titular": "Bolivia encara un cambio cambiario en medio de incertidumbre y tensión económica",
+    "fuente": "Identidad Correntina",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcHl3VWFWQUNzRmpfbl9XN0pXbXBHRmdUZlBBQUVoZWRiOUtLdDdmTGs4QjAtYUNEVmZod0xsMDZIX0lhdnppNmlSOWR1VEt2V1Q3c3RzSUthakdib2Zob1plTjk2Y1c3N2EtYU0zVHZrUE9mSWJDcDhITEFlclZYY09WOXdSY1hqTkhrWGMwdVBOUDVtVXJMUGoyTzVFQUJURENwODFsaVllOFJCTnlQdlR4ZG9SWGJ1bEFqaTZCdk9RalpzbjdlODZlN2FPZHVq?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "¿A cuánto cerró el dólar paralelo hoy? Revisa la variación de compra y venta de este martes",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOHdZcnpidXpGR2dpbXVNc05KMUdwN25ydWY1b2l3MHROTm51NzFkZzRob3dRUTU4TnR1QnI0dFZoV3pXcmkwOFNxT2NYblFUbHlybmFQQWh0Wjk3WDBRNzgtX2JpTGhBTnZtU1poNmJZZVItbXdyNEhqakhjMV9PanJ6al9hOWFtQXRDckRQR1RrVEJDV2l3NV8xbU0zU0dEbVh0Q0xncGJlbjVjV2dPeWlCR25yek51U1VUbnZGZ3VEMUR4YW5fSXR1enpha3k2SFZUNQ?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQ0VGOWJPNkVVTEF6WjI2UkQ2QzF0Uk15ZE95WHNDRnRtbXUycVBrRWdCOWc4N1hKbXVFX0JFOW51cDRnendwUFl4enFrR3BGYkp6Q20yOTk5U0xPZ255WjZHYmpxcDFzTHF5YVRPRnJtdUs2a0Y2ZlJ1bFJaYVVCaEhSY0FuWUZLNTNFcnV4cUdtQUFkTWtneWJFMThsZE15SFJMeUJVYm1MVUM0QUhxNHo3MVhXdU85bW5ubWNrcF95UmxndC1TWURiNDRXdW9iVlF3dGtn?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "¿Cómo se mueve el dólar en Bolivia? Revisa los valores de este martes",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkNJNElQa2ZOcXdldXVvV2I2VHhmaEw2cWF3QkhJRnFGOUtPZEhJdlFJbEhHQVFZelNnNFdndlVZVGFZbTFnbHhXNUg4SkJQRUxpUTFNRXAtZ0pEUFhPLXEzQl9WSllBdGpEVFcyXzFDMjAyS1N3RmZ6MktVbG5PZWZ5b29uRGJoQm80akp4ajJPTXpkMkJqRzhFWHByM09GX0RyZ3FhQVlja1R2elZvX0hINHFzNDVC?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "Paz reconoce que abastecimiento de combustibles es un \"pendiente\" del Gobierno boliviano",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa1l5Z29MaTFPYUpfN0J0NS03WHJhaHlLYldaQ3o5dmJuYS1XNEhvRWliME55amJpY1ozamNJdVc3RFhiM0ZaRmc5eVo3d2p4NUdnWE1jY0JKZEtaUWQ0akxwdWwyOVBkTVJZdVVLYjNmcDZQVVZWeEw3LXRWRDVPRVlsR3hrai1uYk5meVpCS0NsenNUNjYxSkZwN2RIUWNiZWo0bUVkVENXVjd3Y1pPMHBrc092ZDRhSm5sT1FLQ2VlRFU2Q0RBVlpkLTlUOXZVakE?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "El dólar sube en Bolivia y crece la tensión cambiaria",
+    "fuente": "Identidad Correntina",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFNabVlhUC1kYmpSeVZvck1QMGlublNBLUVCVzNhbllZRUNPaFgyUURHVDk0WExLcXh0ZjBVUlRpWUFKMzBsNmdvQmZGUzdpZmpCT3FZQXBRZGdmOUNucnd6V251Zkp4Si1Vdjhnamh2NzdEOVlkQjh6VXU2OHU4WWl3UVJVa05HZmZRVzlZbGEybjFuSnZnTWpDVkptWGdnd1Exa3VZbWlrSDdG?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "¡Atención profesionales! El BCB abre postulaciones para tres puestos clave hasta el 14 de diciembre",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLTlVUTBVWmZCaGd6S1JjZk1KTGhhQ0EzZmFhaXFXUnVxN0ZKcUJfTGd4ZlZaS3FwTXh6VGtNZGkycktlanl4eVlHalBtSE1WZ2JUSWVjWTRfSk1MTXo3NWw1cUlkWFJDUUVZTXFydndaeEp1M0xZSkt1bDRpSnUtVjlSYW05a2FOQUVsTUFzaUFKWjY2Tld3QVZlZzNTSXZITmlXMlVFeXVyeDlVVEZEcXR1R2hfQUpKYnZYdUZUM0VVUQ?oc=5"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titular": "Exdirigente ratifica pedido de derogar el decreto 5716",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWxvYUw5N1NfX0RKMDZMWF9XdUNwTlJOcjROSjI4ZEhxNmxRTG9WNWNGYnB1X0NFYXhlbzBlZURGalNDOXFWUG9hSzdqQ1dMY1ZBTTE1ZHRkanZUTmxOMUZnU3RjTzh4YmVBUk5DbkFyTXlVMUdDN2xSV194blhRdmd6VWo1RHFRZ3ZobXpzanFNdU9wS2FLNTdoejYzLUhFM0NZUUszRQ?oc=5"
   },
   {
     "fecha": "2026-12-07",
@@ -635,6 +671,12 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-06",
+    "titular": "¿Tienes un billete en mal estado? El BCB explica cuándo conserva su valor y cómo cambiarlo",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNam5IbXMySjAxc041YVZYdWhleDhLQXQ0Wlc0ZTZ5ajJfcEdHYklSc3NlMVBlb3hWQmxKRWVqcDI3NmF1YWhqYWhnMGVIVEVoZzAwVjNVdTY5YWVJQzNHczFnVzFwdC1zTjdtNzB3eUdDLVI1VU5MLUNLUGFVVTBTYmloWTZBeU1ZRGw3VG40THc2QWMzRVZhczZ4N1V4Vk1aVFFrSDFoWlhNWjJBZW1fRWFpcmV0RE5MU2FUVlVlODltWUFqOGNVVkdjR0FkV2tsYWZnag?oc=5"
+  },
+  {
+    "fecha": "2026-12-06",
     "titular": "La inflación acumulada en Bolivia alcanza el 7,20% hasta noviembre de 2026",
     "fuente": "Red Uno",
     "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1g0SVhJM2NROGc2aWhFN0h6S3YxVUNsWmIyYmlvS0NuZEhhQlFaV2ZYeDBYRnRfUGZ1eURrZ3N4aTA2bGxER1RnQ2QwMi05QWNxMTh2YjNldURxMXRtc1pJcnREc1J3ZkcwTVhYUzRWNGEzd3d3MGRiR1lmTzhPTHNuUnlld0tvT2NGSWFKYXdzeE1TODRZRzEydHFQeWdYa1Z1emRPb2pyR1gwNGNuazVhcWNocVoxTEdxdXNxQVE?oc=5"
@@ -647,27 +689,21 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-06",
-    "titular": "¿Tienes un billete en mal estado? El BCB explica cuándo conserva su valor y cómo cambiarlo",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNam5IbXMySjAxc041YVZYdWhleDhLQXQ0Wlc0ZTZ5ajJfcEdHYklSc3NlMVBlb3hWQmxKRWVqcDI3NmF1YWhqYWhnMGVIVEVoZzAwVjNVdTY5YWVJQzNHczFnVzFwdC1zTjdtNzB3eUdDLVI1VU5MLUNLUGFVVTBTYmloWTZBeU1ZRGw3VG40THc2QWMzRVZhczZ4N1V4Vk1aVFFrSDFoWlhNWjJBZW1fRWFpcmV0RE5MU2FUVlVlODltWUFqOGNVVkdjR0FkV2tsYWZnag?oc=5"
-  },
-  {
-    "fecha": "2026-12-06",
     "titular": "Así arranca el dólar paralelo este domingo 6 de diciembre",
     "fuente": "eju.tv",
     "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaGNxR0c4VG5DQWlXczFVR0NKcG9EN0RtTWltNUY3dFZtM2VJMnBSUkYtUXV2R2ctdzA4R1lzNW5VVzlOZEl1Wk41bHI0Q0lBbE5XUkd4bzF5NFNKX29MSWJwdlVVRWpmNHpaVTJWRnc3cXRDUHdBLUxOUXF1aDRxeEhKS0VZaDh6?oc=5"
   },
   {
     "fecha": "2026-12-05",
-    "titular": "Los transportistas bolivianos desafían al Ejército con una huelga contra la austeridad del FMI",
-    "fuente": "World Socialist Web Site",
-    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByTUZ2SzRSTURwTXpHTU05eTBSVFVPS2x5T3lXdWhqeHl3azM1a0FjaUJLR04xV2ZBaTQ5VUVLRUpUZjhLUVdOdGgwSktGUlpkdDZILWxON2JiRldRbmR1ZFBzRjI5YjZL?oc=5"
-  },
-  {
-    "fecha": "2026-12-05",
     "titular": "Así cotiza el dólar en Bolivia este 5 de diciembre: estos son los precios del mercado oficial y paralelo",
     "fuente": "eju.tv",
     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN0ZqUlBkdGE4TEZQcERGRW5KOFZSM3F6SndYMUJaMnlvQW9Lb09iX2FIN1VvTndmU1k1bVg4Yi11QXM1dGFNZWVYRDY4NjdQSFg1X0R3WUF4SkRqajlwWWY0SW5xNkp4Rm83OFR2OThDd2xHa2cxbV8tNkN4UllxVFJmZWdSb2NaQWwyVkdFcFZhRFJYektEbnVZbC1fbTU2djBZcmk1WTBlcWZpTHloVUdxZ0JDZ2VlUF9ybDRmeHZ3bXZhcnc?oc=5"
+  },
+  {
+    "fecha": "2026-12-05",
+    "titular": "Los transportistas bolivianos desafían al Ejército con una huelga contra la austeridad del FMI",
+    "fuente": "World Socialist Web Site",
+    "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByTUZ2SzRSTURwTXpHTU05eTBSVFVPS2x5T3lXdWhqeHl3azM1a0FjaUJLR04xV2ZBaTQ5VUVLRUpUZjhLUVdOdGgwSktGUlpkdDZILWxON2JiRldRbmR1ZFBzRjI5YjZL?oc=5"
   },
   {
     "fecha": "2026-12-04",
@@ -743,21 +779,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-02",
-    "titular": "Anticréticos en dólares: Qué hacer cuando vence el contrato y no hay divisas para la devolución",
+    "titular": "Así cotiza el dólar este 2 de diciembre: el BCB actualiza el precio oficial",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb0pva0xDRHdXbVUyazl3ZzNLY0dmNlhrRVRhcGRBc0habmlzUmlBZEZHTHBsQ3hDd0VRRUdIR2pvcjBkdFhXUGVlZ1dmMDVKZ1EyR3lkUnFzYmRzTEF4OXIzN01qVUVtMmY2UHQ3VDlHQjNiNTRGajJIZkZCRW56dlpCLTExSUJjVlJ5RWRsRHdNTUFyTHNxMUZTZ3p6QUhfWTBTZEs0aGJNODBGZnJEYXlYNndOQjBWbEhIa2pyWlA5WGJ6N3ZacEFUd0wzQzBMdDZRWER6Tmp3Zw?oc=5"
-  },
-  {
-    "fecha": "2026-12-02",
-    "titular": "¿A cuánto cotiza el dólar en Bolivia este miércoles?",
-    "fuente": "Red PAT",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkZzWlcxRXlUUmUwcVpPdkJ1NVp0Z2t6bXBDRkx5NDk3QmJOZWlCRGx4ZHNQTFluYW00dDEwakZ6cXJ0dXh0aEZBTF9CaEZNbVo4dkRmYkFOZ0FIbGZsMzFuUGZEZHpfMkZma0NSSzh1YUxpSWFHNFFIcXp6bG91eTItODAyUXc?oc=5"
-  },
-  {
-    "fecha": "2026-12-02",
-    "titular": "Bolivia enfrenta un desafío que la dolarización no podría resolver",
-    "fuente": "Emisora Costa del Sol 93.1 FM",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDBBT0NyUWV6VEw2S0k4OXJxMFE2ZC1ydWd3NWk1cHN2WlNVWnFsWVVDdnBBYnhwSDFxU3NaNVJrUnUweGJIREZDY2hwX0ZfcWJtcm90bGFLb1ZaRlR1QzVnYTZhV2tQajNOMGN5bUxKbmZtR0MxX09GQnN2eFBtNGxWbTF1RVRGeHdrZVNPYmZSYlZiZjlqZDE4UGdXSVJURnhCOHZOSkY?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUhSazBXcUtPbm1yWTJ3X1FUXzd1Q3BvZGpaZWMzYjRpaUtuUlRDVlprYktpNUFDNnVVMm9vcUF6eHVJYlVSLUFOeGdla21jdjBYS19rVFl0S3BabHRWUGg1bkEzeDNjZ3BGTk11Wl9LYUtIaEFwa0xWUnMyeEctbjJIRDNpQTBIOXozNmthMXZ6cDJweGZCa29sMzBuVTBTWUlIajJ3cHZCaXVGd3JsQXBfRk81Q20yNUNSdmwwUQ?oc=5"
   },
   {
     "fecha": "2026-12-02",
@@ -767,9 +791,21 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-12-02",
-    "titular": "Así cotiza el dólar este 2 de diciembre: el BCB actualiza el precio oficial",
+    "titular": "Bolivia enfrenta un desafío que la dolarización no podría resolver",
+    "fuente": "Emisora Costa del Sol 93.1 FM",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaDBBT0NyUWV6VEw2S0k4OXJxMFE2ZC1ydWd3NWk1cHN2WlNVWnFsWVVDdnBBYnhwSDFxU3NaNVJrUnUweGJIREZDY2hwX0ZfcWJtcm90bGFLb1ZaRlR1QzVnYTZhV2tQajNOMGN5bUxKbmZtR0MxX09GQnN2eFBtNGxWbTF1RVRGeHdrZVNPYmZSYlZiZjlqZDE4UGdXSVJURnhCOHZOSkY?oc=5"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titular": "¿A cuánto cotiza el dólar en Bolivia este miércoles?",
+    "fuente": "Red PAT",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQkZzWlcxRXlUUmUwcVpPdkJ1NVp0Z2t6bXBDRkx5NDk3QmJOZWlCRGx4ZHNQTFluYW00dDEwakZ6cXJ0dXh0aEZBTF9CaEZNbVo4dkRmYkFOZ0FIbGZsMzFuUGZEZHpfMkZma0NSSzh1YUxpSWFHNFFIcXp6bG91eTItODAyUXc?oc=5"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titular": "Anticréticos en dólares: Qué hacer cuando vence el contrato y no hay divisas para la devolución",
     "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUhSazBXcUtPbm1yWTJ3X1FUXzd1Q3BvZGpaZWMzYjRpaUtuUlRDVlprYktpNUFDNnVVMm9vcUF6eHVJYlVSLUFOeGdla21jdjBYS19rVFl0S3BabHRWUGg1bkEzeDNjZ3BGTk11Wl9LYUtIaEFwa0xWUnMyeEctbjJIRDNpQTBIOXozNmthMXZ6cDJweGZCa29sMzBuVTBTWUlIajJ3cHZCaXVGd3JsQXBfRk81Q20yNUNSdmwwUQ?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb0pva0xDRHdXbVUyazl3ZzNLY0dmNlhrRVRhcGRBc0habmlzUmlBZEZHTHBsQ3hDd0VRRUdIR2pvcjBkdFhXUGVlZ1dmMDVKZ1EyR3lkUnFzYmRzTEF4OXIzN01qVUVtMmY2UHQ3VDlHQjNiNTRGajJIZkZCRW56dlpCLTExSUJjVlJ5RWRsRHdNTUFyTHNxMUZTZ3p6QUhfWTBTZEs0aGJNODBGZnJEYXlYNndOQjBWbEhIa2pyWlA5WGJ6N3ZacEFUd0wzQzBMdDZRWER6Tmp3Zw?oc=5"
   },
   {
     "fecha": "2026-12-01",
@@ -833,27 +869,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-11-28",
-    "titular": "Precios del dólar y diésel golpearon con dureza a exportadores del país",
-    "fuente": "Prensa Mercosur",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON25PS3lCcnhMci0za3VyQ3V6Q00wWVdLazN5WHJJY1diazdKY1hBOWlhWmxid3g5bHIyUlpnZEZnQ0haczM2cXJ5elZFTzdpNEliUnplbUFWWnA5SEwzZnJ1Tkd5NEstZ1NOQWc4NC1mSTFsOUoxRkZWR2l3ZVNlREtUbk9oZ0J6Zjdqa193b09HblY5WE9rQzVZNWdhVmdDbXdGbnVBWjZSMDRYM0FF?oc=5"
-  },
-  {
-    "fecha": "2026-11-28",
-    "titular": "BCB fija el tipo de cambio en Bs. 11,90 por dólar",
-    "fuente": "La Patria Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5"
-  },
-  {
-    "fecha": "2026-11-28",
-    "titular": "Así cotiza el dólar paralelo este sábado 28 de noviembre en Bolivia",
-    "fuente": "eju.tv",
-    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTndyOXhlR2x6cWljbmFWaXl5cDZ0WTdrYmpUblJ4NXJRN1NxZURac1B1QmNmbGRrZEtoNFctakVmXzRRZGVqRGMzWXJnRFlpNGR6SWNFYkFCYWlWYTAzRTBVOEhPUTNaYWhSVklRX2FGakFKaGJRVW1jRjF0cVU4UTBITm8yQnQ5UEN5WW9QaFFKYTQwX2c?oc=5"
-  },
-  {
-    "fecha": "2026-11-28",
-    "titular": "Dólar oficial Bolivia Bs 11,90: prima del USDT baja a 1,4%",
-    "fuente": "Criptoinforme",
-    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV0VTYnZ1bnZuVW5idUlsOUt5MkZCOWQ3WXZKMU1PYkVjaGpWWURFRXktZF83b2JIZlgwS3RPS05OYXRRNUV5OFVLbVhHSUFVNGJWLURYa2Jxa2JCMXdtbFo2X2RqUVNIOUtod2ZDc1c0ZnQ1dVRSRmlRZw?oc=5"
+    "titular": "Crédito para productores: ¿Hasta cuánto dinero pueden solicitar?",
+    "fuente": "Red Uno",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUU5xXzBJaEg0S2laLXp2SEwtRkFkX2FRVXZHaFlaRlFzNy1rUlVTbFlVcFdPVDU2YmxMRmU1aWJPRlZrTFRZSjNmcGxId2tVLVFMYU84bmw0ejZwS0tpZ3RhVmZYeTVfb0tWaVFhVzJOT0ZNckZtZF9Kbi1ubkIwVjY3elptSVhpeEFQaDRRQlpiSG52Ym9HVnJEdG11MTJWb0tueDBuclJPUURjdFV4UQ?oc=5"
   },
   {
     "fecha": "2026-11-28",
@@ -863,9 +881,9 @@ const NOTICIAS_AUTOMATICAS = [
   },
   {
     "fecha": "2026-11-28",
-    "titular": "Crédito para productores: ¿Hasta cuánto dinero pueden solicitar?",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUU5xXzBJaEg0S2laLXp2SEwtRkFkX2FRVXZHaFlaRlFzNy1rUlVTbFlVcFdPVDU2YmxMRmU1aWJPRlZrTFRZSjNmcGxId2tVLVFMYU84bmw0ejZwS0tpZ3RhVmZYeTVfb0tWaVFhVzJOT0ZNckZtZF9Kbi1ubkIwVjY3elptSVhpeEFQaDRRQlpiSG52Ym9HVnJEdG11MTJWb0tueDBuclJPUURjdFV4UQ?oc=5"
+    "titular": "Dólar oficial Bolivia Bs 11,90: prima del USDT baja a 1,4%",
+    "fuente": "Criptoinforme",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fV0VTYnZ1bnZuVW5idUlsOUt5MkZCOWQ3WXZKMU1PYkVjaGpWWURFRXktZF83b2JIZlgwS3RPS05OYXRRNUV5OFVLbVhHSUFVNGJWLURYa2Jxa2JCMXdtbFo2X2RqUVNIOUtod2ZDc1c0ZnQ1dVRSRmlRZw?oc=5"
   },
   {
     "fecha": "2026-11-28",
@@ -874,33 +892,15 @@ const NOTICIAS_AUTOMATICAS = [
     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWVFUkpuNzV6VE5hY0p1eFpBLXNSN1hWcVhvRjlhUHdYWTJYbHBTaE05TTVPV3pjT2t0ZDZYZlY1Q3h4NGFUYkZrXzVFNmJjWlJIRDFieXg1bGl1bHNHQkEydzl0Tkg2Z01hLXVpemxCOV96LU9iMXRNVzJMVGdEZ09WWkVueWZTbUlOVU95VUlVMHlwWV9LQ2NJQ2tNVWdoaU1xeWwyTE51S2xqM3kxbG51OGs3WndiZWc?oc=5"
   },
   {
-    "fecha": "2026-11-27",
-    "titular": "FMI hace una evaluación para otorgar a Bolivia un segundo préstamo de $us 212 millones",
-    "fuente": "El Mundo Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDNJLXl6eXc2alNRUWdGUndMaVJUSDhNVDExdjBwZzlMTUpoRkF4NzA0a09Bcno3dFl1cC1FSTBwaElnd0t3SlFyejdpZHhLVVhvYWoyRlczZnR6NWZMQjNNZTRIOUlWTVR5VFNzZUJYX1BwbXVlNEl1ckZRa1FINm1nVDNmb2FTR3NnUFYwSTRuZ3JnWXFPN1o2SlNwTUdxb0tpLWdPb19waFpjQmc?oc=5"
+    "fecha": "2026-11-28",
+    "titular": "BCB fija el tipo de cambio en Bs. 11,90 por dólar",
+    "fuente": "La Patria Bolivia",
+    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUNoRkhrQ0JfS3NuT3FQT1ZsRmZINjNub0IzdDBiQjh4cjk1ejN4RER4b29YeXlCQWN3Y0Zpa3NDVHZHaWxYM19LZTBaMXBUYzFmdnFmb2ZDZ0g1TzlsZ2VKQWlTT1VNME5ETHVyUWdOOUxmbGJGaGd1dVg2SUxhTA?oc=5"
   },
   {
-    "fecha": "2026-11-27",
-    "titular": "Bolivia accede a un segundo desembolso del FMI por 212 millones de dólares",
-    "fuente": "Red Uno",
-    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWHhWSUE5QlZKOHNsVUxTZkd0UGtmU2kxY3BnMTJFM05ROU9vU3ZCUmpVVFJTS3BLc2dTaGtPQWJlOW1MVDZGOUdERjZiTnBsVEpMVEhwSExmaTNxNjRySVVGT29MRk5iZm42SlBZWU1yUW0xa3RndDBOb21RejZnTG1sOVpjT1JhcHRkcW9HYW43UTNYaDNYYkpvd0l6Y043a1ZaX09jdmVDdTk0cmh2LXI3MnZhRnR6SlR6Mklxd0c?oc=5"
-  },
-  {
-    "fecha": "2026-11-27",
-    "titular": "Dólar paralelo supera los Bs 12 (16:33)",
-    "fuente": "El Diario - Bolivia",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGtBZG5sTDVSWW02TC1xdUs1OHhvZDMxZFJKNG9aVW9sT2FxV094dzZyaGI0UnQ3UFFNU3FJSG5Ebmpvbl8zMDVpWElvTjhFdjU4SGFBNDVveDJicGRlRnBmTlcyOElSMGxSN0dqYTdsQWxRMXBwdE0xSkRheDRrUUVSOTRnYUk?oc=5"
-  },
-  {
-    "fecha": "2026-11-27",
-    "titular": "Billetes del Bicentenario bajo investigación: exdirector jurídico del BCB enviado a la cárcel",
-    "fuente": "Bolivia.com",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOXh4X1pjVktmQVp0NHI3ZzNLaENfVklycDFrX0RpY3BDcDhnSlJUb1RYZ2djNG0wOEw1UHcxREo1R01kUm1vYlp0NlBfVEZiU3l1OG53Nmo1akdlSHlRMkRjWGNSejhfQ0V2a09jeXFyMC1mOHRwQ0gxbFZBb29VejJtQ3lWWkhOdnpWV2FCYzQ2dDFzVHdpVHBoNC1GTG9PTUh5RTYxLXlRcV9SZi10UzgwcjROSGtyRDFzenBaMzdHMzlidzRBTDFyWjFYVDN4?oc=5"
-  },
-  {
-    "fecha": "2026-11-27",
-    "titular": "El FMI aprueba a Bolivia y analiza dar otro crédito",
-    "fuente": "Correo del Sur",
-    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ0Z3SUlDcDZuZlhZNk5tSlBEeW5PUHVvM3NfUUd2U0ZHTmdZMjc4RS1hMkNCemNsZ2piLVdNNVppcFFKYjNDSHA4YkFsTE9JSnBmUUFrblAyUW9OallWdms3N183Z0hJTXBudnU0TDVKZEdSdFdlRWF3SW9EaXExVEtEVWV3ckVPQmYxN0doR3BneGlRU0laUEwwWEJKUnMx?oc=5"
+    "fecha": "2026-11-28",
+    "titular": "Precios del dólar y diésel golpearon con dureza a exportadores del país",
+    "fuente": "Prensa Mercosur",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON25PS3lCcnhMci0za3VyQ3V6Q00wWVdLazN5WHJJY1diazdKY1hBOWlhWmxid3g5bHIyUlpnZEZnQ0haczM2cXJ5elZFTzdpNEliUnplbUFWWnA5SEwzZnJ1Tkd5NEstZ1NOQWc4NC1mSTFsOUoxRkZWR2l3ZVNlREtUbk9oZ0J6Zjdqa193b09HblY5WE9rQzVZNWdhVmdDbXdGbnVBWjZSMDRYM0FF?oc=5"
   }
 ];
