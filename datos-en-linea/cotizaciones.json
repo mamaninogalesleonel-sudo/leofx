@@ -1,4 +1,4 @@
-{"actualizado": "2026-12-20T01:54", "cotizaciones": [
+{"actualizado": "2026-12-20T13:36", "cotizaciones": [
   {
     "fecha": "2026-10-22",
     "oficial": 11.75,
@@ -352,5 +352,11 @@
     "oficial": 11.74,
     "compra": 11.91,
     "venta": 11.88
+  },
+  {
+    "fecha": "2026-12-20",
+    "oficial": 11.74,
+    "compra": 11.9,
+    "venta": 11.86
   }
 ]}
