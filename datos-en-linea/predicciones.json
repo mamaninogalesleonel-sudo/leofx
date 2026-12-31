@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T03:41",
+ "actualizado": "2026-12-31T16:24",
  "predicciones": [
   {
    "serie": "compra",
@@ -4487,6 +4487,72 @@
    "esperado": 11.8386,
    "minimo": 11.6794,
    "maximo": 11.9978,
+   "metodo": "brecha"
+  },
+  {
+   "serie": "compra",
+   "hecha": "2026-12-31",
+   "base": 12.01,
+   "plazo": 1,
+   "objetivo": "2027-01-01",
+   "esperado": 12.015,
+   "minimo": 11.963,
+   "maximo": 12.067,
+   "metodo": "suavizado"
+  },
+  {
+   "serie": "compra",
+   "hecha": "2026-12-31",
+   "base": 12.01,
+   "plazo": 30,
+   "objetivo": "2027-01-30",
+   "esperado": 12.015,
+   "minimo": 11.8266,
+   "maximo": 12.2034,
+   "metodo": "suavizado"
+  },
+  {
+   "serie": "compra",
+   "hecha": "2026-12-31",
+   "base": 12.01,
+   "plazo": 7,
+   "objetivo": "2027-01-07",
+   "esperado": 12.015,
+   "minimo": 11.884,
+   "maximo": 12.146,
+   "metodo": "suavizado"
+  },
+  {
+   "serie": "oficial",
+   "hecha": "2026-12-31",
+   "base": 11.86,
+   "plazo": 1,
+   "objetivo": "2027-01-01",
+   "esperado": 11.86,
+   "minimo": 11.8094,
+   "maximo": 11.9106,
+   "metodo": "brecha"
+  },
+  {
+   "serie": "oficial",
+   "hecha": "2026-12-31",
+   "base": 11.86,
+   "plazo": 30,
+   "objetivo": "2027-01-30",
+   "esperado": 11.8589,
+   "minimo": 11.6204,
+   "maximo": 12.0973,
+   "metodo": "brecha"
+  },
+  {
+   "serie": "oficial",
+   "hecha": "2026-12-31",
+   "base": 11.86,
+   "plazo": 7,
+   "objetivo": "2027-01-07",
+   "esperado": 11.8589,
+   "minimo": 11.6931,
+   "maximo": 12.0246,
    "metodo": "brecha"
   }
  ]
